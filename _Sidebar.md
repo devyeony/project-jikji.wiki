@@ -9,7 +9,7 @@
 ### 🚀 Project
 
 - [Tech Stack](https://github.com/devyeony/spring-react-project/wiki/Tech-Stack)
-- [Feature List](https://github.com/devyeony/spring-react-project/wiki/)
+- [Feature List](https://github.com/devyeony/spring-react-project/wiki/Feature-List)
 - [UI Design](https://github.com/devyeony/spring-react-project/wiki/)
 - [ERD](https://github.com/devyeony/spring-react-project/wiki/)
 - [API](https://github.com/devyeony/spring-react-project/wiki/)
