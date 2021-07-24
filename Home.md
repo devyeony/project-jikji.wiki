@@ -1,4 +1,6 @@
-- 프로젝트 소개
+### ✨ **Intro**
+---
+### ✨ **Team**
 ---
 ### ✨ **Member**
 |Backend, Server|Frontend, UX/UI|
