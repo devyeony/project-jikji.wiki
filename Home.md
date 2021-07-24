@@ -4,5 +4,5 @@ Welcome to the spring-react-project wiki!
 
 |Backend, Server|Frontend, UX/UI|
 |:---:|:---:|
-|<img src="https://avatars.githubusercontent.com/u/54801793?v=4" width="200px">|테스트2|
+|<img src="https://avatars.githubusercontent.com/u/54801793?v=4" width="200px">|Minseo-Gang|
 |김연희([@devyeony](https://github.com/devyeony))|강민서([@Minseo-Gang](https://github.com/Minseo-Gang))|
