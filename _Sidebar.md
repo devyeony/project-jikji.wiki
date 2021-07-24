@@ -43,7 +43,7 @@
 ### 📝 Sprint Retrospective
 
 - [Week 1](https://trello.com/b/3NriI4G8/sprint-retrospective-week-1)
-- [Week 2](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-2)
+- [Week 2](https://trello.com/b/H4SrYd7Z/sprint-retrospective-week-2)
 - [Week 3](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-3)
 - [Week 4](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-4)
 - [Week 5](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-5)
