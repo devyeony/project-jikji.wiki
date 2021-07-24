@@ -36,6 +36,7 @@
 - [Week 2](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-2)
 - [Week 3](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3)
 - [Week 4](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4)
+- [Week 5](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-5)
 
 ---
 
@@ -45,6 +46,7 @@
 - [Week 2](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-2)
 - [Week 3](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-3)
 - [Week 4](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-4)
+- [Week 5](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-5)
 
 ---
 
