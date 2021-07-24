@@ -1,4 +1,3 @@
-Welcome to the spring-react-project wiki!
 - 프로젝트 소개
 ---
 ### 👬 **Member**
