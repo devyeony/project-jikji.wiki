@@ -8,19 +8,19 @@
 
 ### 🚀 Project
 
-- Tech Stack
-- Feature List
-- UI Design
-- ERD
-- API
+- [Tech Stack](https://github.com/devyeony/spring-react-project/wiki/Tech-Stack)
+- [Feature List](https://github.com/devyeony/spring-react-project/wiki/)
+- [UI Design](https://github.com/devyeony/spring-react-project/wiki/)
+- [ERD](https://github.com/devyeony/spring-react-project/wiki/)
+- [API](https://github.com/devyeony/spring-react-project/wiki/)
 
 ---
 
 ### 🤝 Rules
 
-- Cooperation Rules
-- Git Rules
-- Coding Convention
+- [Cooperation Rules](https://github.com/devyeony/spring-react-project/wiki/)
+- [Git Rules](https://github.com/devyeony/spring-react-project/wiki/)
+- [Coding Convention](https://github.com/devyeony/spring-react-project/wiki/)
 
 ---
 
@@ -32,19 +32,19 @@
 
 ### 🗣️ Daily Scrum
 
-- Week 1
-- Week 2
-- Week 3
-- Week 4
+- [Week 1](https://github.com/devyeony/spring-react-project/wiki/)
+- [Week 2](https://github.com/devyeony/spring-react-project/wiki/)
+- [Week 3](https://github.com/devyeony/spring-react-project/wiki/)
+- [Week 4](https://github.com/devyeony/spring-react-project/wiki/)
 
 ---
 
 ### 📝 Sprint Retrospective
 
-- Week 1
-- Week 2
-- Week 3
-- Week 4
+- [Week 1](https://github.com/devyeony/spring-react-project/wiki/)
+- [Week 2](https://github.com/devyeony/spring-react-project/wiki/)
+- [Week 3](https://github.com/devyeony/spring-react-project/wiki/)
+- [Week 4](https://github.com/devyeony/spring-react-project/wiki/)
 
 ---
 
