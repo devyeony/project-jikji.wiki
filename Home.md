@@ -24,8 +24,8 @@
 스프린트(단위:1주일)가 끝날 때마다 이번 주 회고 및 다음 주 계획
 |스프린트|기간|
 |---|---|
-|1주차|[2021년 8월 2일-2021년 8월 8일](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-1)|
-|2주차|[2021년 8월 9일-2021년 8월 15일](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-2)|
-|3주차|[2021년 8월 16일-2021년 8월 22일](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-3)|
-|4주차|[2021년 8월 23일-2021년 8월 29일](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-4)|
-|5주차|[2021년 8월 30일-2021년 9월 5일](https://github.com/devyeony/spring-react-project/wiki/Sprint-Retrospective-Week-5)|
+|1주차|[2021년 8월 2일-2021년 8월 8일](https://trello.com/b/3NriI4G8)|
+|2주차|[2021년 8월 9일-2021년 8월 15일](https://trello.com/b/H4SrYd7Z)|
+|3주차|[2021년 8월 16일-2021년 8월 22일](https://trello.com/b/818MtZit)|
+|4주차|[2021년 8월 23일-2021년 8월 29일](https://trello.com/b/fkm85m4B)|
+|5주차|[2021년 8월 30일-2021년 9월 5일](https://trello.com/b/iq3g8Znw)|
