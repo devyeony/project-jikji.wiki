@@ -10,7 +10,9 @@
 
 ### 🤝 Rules
 
-- 
+- Cooperation Rules
+- Git Rules
+- Coding Convention
 
 ---
 
@@ -39,3 +41,5 @@
 ---
 
 ### 🔧 Tech Sharing
+
+-
