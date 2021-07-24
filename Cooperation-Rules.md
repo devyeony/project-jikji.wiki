@@ -1,7 +1,7 @@
 데일리 스크럼
 
 스프린트 회고
-- https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique#instructions
+- https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique
 
 ### 협업 관리 툴
 - 깃허브
