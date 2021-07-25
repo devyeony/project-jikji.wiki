@@ -1,8 +1,17 @@
 ## ✨ Daily Scrum
+- 매일 아침 
 
 ## ✨ Sprint Retrospective
-#### 참고
-  - [4Ls Retrospective](https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique)
+- 스프린트는 1주일 단위로 한다.
+- 매주 일요일 #시에 Google Meet으로 원격 화상 회의를 하며 스프린트를 회고한다.
+- 남아있는 Issue를 확인하며 종료된 Issue는 Close한다.
+- 스프린트 회고시 Trello를 활용하여 [4Ls Retrospective](https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique) 방식으로 한다.
+  - Milestones
+  - Loved
+  - Loathed
+  - Longed For
+  - Learned
+  - Actions
 
 ## ✨ Collaboration Tools
 #### Github
