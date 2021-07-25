@@ -2,7 +2,7 @@
 
 ## ✨ 스프린트 회고
 #### 참고
-  - https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique
+  - [4Ls Retrospective](https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique)
 
 ## ✨ 협업 관리 툴
 #### Github
