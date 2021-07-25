@@ -42,11 +42,12 @@
 
 ### 📝 Sprint Retrospective
 
-- [Week 1](https://trello.com/b/3NriI4G8)
-- [Week 2](https://trello.com/b/H4SrYd7Z)
-- [Week 3](https://trello.com/b/818MtZit)
-- [Week 4](https://trello.com/b/fkm85m4B)
-- [Week 5](https://trello.com/b/iq3g8Znw)
+- [1st Sprint](https://trello.com/b/3NriI4G8)
+- [2nd Sprint](https://trello.com/b/H4SrYd7Z)
+- [3rd Sprint](https://trello.com/b/818MtZit)
+- [4th Sprint](https://trello.com/b/fkm85m4B)
+- [5th Sprint](https://trello.com/b/iq3g8Znw)
+- [6th Sprint](https://trello.com/b/iq3g8Znw)
 
 ---
 
