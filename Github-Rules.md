@@ -1,0 +1,4 @@
+- Issue Template, label, 이슈 작성 방법
+- Git Flow
+- Commit Rules
+- Pull Request 방법(Pull Request Template)
