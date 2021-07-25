@@ -23,4 +23,6 @@
 - Issues와 연결하여 프로젝트 진행 과정을 관리하기 위해 스크럼 보드로는 Github Projects 사용
 - Trello는 [스프린트 회고 항목](https://github.com/devyeony/spring-react-project/wiki/Cooperation-Rules#-스프린트-회고)에서 언급했듯이 매주 스프린트를 끝내고 4Ls Retrospective로 활용
 #### Figma
+- 스토리보드(Wireframe, Flow Chart, Prototype 등) 제작시 많이 사용되는 툴
+- 화면 설계에서 활용하며 댓글 기능을 활용하여 피드백
 #### 노션? 구글 스프레드시트
