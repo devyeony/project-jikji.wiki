@@ -21,9 +21,9 @@
 - Github Projects와 비슷한 기능을 하며 Jira와 같이 많이 쓰이는 협업 툴
 - Issues와 연결하여 프로젝트 진행 과정을 관리하기 위해 스크럼 보드로는 Github Projects 사용
 - Trello는 [Sprint Retrospective 항목](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-Sprint-Retrospective)에서 언급했듯이 매주 스프린트를 끝내고 4Ls Retrospective로 활용
-#### Figma
-- 스토리보드(Wireframe, Flow Chart, Prototype 등) 제작시 많이 사용되는 툴
-- 화면 설계에서 활용하며 댓글 기능을 활용하여 피드백
 #### Notion
 - 마크다운 문법을 사용하며 다양한 템플릿을 제공함
 - 공유 문서 제작에 편리하므로 Wiki를 보완하는 용도로 함께 활용
+#### Figma
+- 스토리보드(Wireframe, Flow Chart, Prototype 등) 제작시 많이 사용되는 툴
+- 화면 설계에서 활용하며 댓글 기능을 활용하여 피드백
