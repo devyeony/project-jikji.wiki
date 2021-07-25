@@ -1,3 +1,7 @@
+<details>
+<summary>2021년 8월 2일-2021년 8월 8일</summary>
+<div markdown="1">       
+
 ## ✨ Day 1 : 2021년 8월 2일
 
 #### 📌 김연희 & 강민서
@@ -103,6 +107,13 @@
   - [내용]
 - 오늘 할 일
   - [내용]
+
+</div>
+</details>
+
+<details>
+<summary>2021년 8월 9일-2021년 8월 15일</summary>
+<div markdown="1">       
 
 ## ✨ Day 8 : 2021년 8월 9일
 
@@ -216,6 +227,13 @@
 - 오늘 할 일
   - [내용]
 
+</div>
+</details>
+
+<details>
+<summary>2021년 8월 16일-2021년 8월 22일</summary>
+<div markdown="1">       
+
 ## ✨ Day 15 : 2021년 8월 16일
 
 #### 📌 김연희
@@ -327,3 +345,6 @@
   - [내용]
 - 오늘 할 일
   - [내용]
+
+</div>
+</details>
