@@ -6,7 +6,7 @@
 
 ## ✨ Collaboration Tools
 #### Github
-- [Github를 이용해서 Project Management 하는 방법 및 전체적인 프로세스](https://github.com/cheese10yun/github-project-management)
+- [Github를 활용하여 Project Management 하는 방법 및 전체적인 프로세스](https://github.com/cheese10yun/github-project-management)
 - Issues 및 Projects
   - [Daily Scrum 항목](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-Daily-Scrum) 참고
 - Wiki
