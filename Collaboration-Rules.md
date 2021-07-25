@@ -1,11 +1,12 @@
 ## ✨ Project Schedule
 
 ## ✨ Daily Scrum
-- 매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유
+- 매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유한다.
 - 매일 아침마다 Github Projects를 보고 오늘 내가 할 일을 계획한다.
   - This Week에 적힌 이번 주에 해야 할 일들을 확인한다.
   - 그 중 오늘 내가 할 일들을 선택하고 In Progress로 옮긴다.
-  - 완료되면 Done으로 옮긴다.()
+  - 완료되면 Done으로 옮긴다.
+    - 이슈가 닫히거나 Pull Request 후 기존 프로젝트에 병합되면 자동으로 Done으로 이동된다.
 
 ## ✨ Sprint Retrospective
 - 스프린트는 1주일 단위로 한다.
