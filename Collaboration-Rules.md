@@ -1,5 +1,7 @@
 ## ✨ Project Schedule
-
+- 스프린트 단위는 기본적으로 1주일로 한다.
+- 팀원의 개인 사정 및 프로젝트와 관련한 사전 준비를 위해 첫 번째 스프린트는 3주로 넉넉하게 잡는다.
+- 백엔드 담당자는 현재 재직 중인 개발자이고 모든 팀원이 학업을 병행하고 있으므로, 일정은 유연하게 조율될 수 있다.
 
 ## ✨ Daily Scrum
 - 매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유한다.
@@ -10,7 +12,6 @@
     - 이슈가 닫히거나 Pull Request 후 기존 프로젝트에 병합되면 자동으로 Done으로 이동된다.
 
 ## ✨ Sprint Retrospective
-- 스프린트는 1주일 단위로 한다.
 - 매주 일요일 #시에 Google Meet으로 원격 화상 회의를 하며 스프린트를 회고한다.
 - 남아있는 Issue를 확인하며 종료된 Issue는 Close한다.
 - 스프린트 회고시 Trello를 활용하여 [4Ls Retrospective](https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique) 방식으로 한다.
