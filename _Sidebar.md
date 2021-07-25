@@ -18,7 +18,7 @@
 
 ### 🤝 Rules
 
-- [Cooperation Rules](https://github.com/devyeony/spring-react-project/wiki/Cooperation-Rules)
+- [Collaboration Rules](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules)
 - [Git Rules](https://github.com/devyeony/spring-react-project/wiki/Git-Rules)
 - [Coding Convention](https://github.com/devyeony/spring-react-project/wiki/Coding-Convention)
 
