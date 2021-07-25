@@ -7,11 +7,21 @@
 - 남아있는 Issue를 확인하며 종료된 Issue는 Close한다.
 - 스프린트 회고시 Trello를 활용하여 [4Ls Retrospective](https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique) 방식으로 한다.
   - Milestones
+    - 이번 주에 있었던 일
+    - 이번 주에 했던 일
   - Loved
+    - 이번 주에 좋았던 일
+    - 앞으로도 계속 하고 싶거나 더 많이 하고 싶은 일
   - Loathed
+    - 이번 주에 나를 열 받게 한 일
+    - 다시는 일어나지 않기를 바라는 것
   - Longed For
+    - ㅇ
   - Learned
+    - 이번 주에 배운 일
+    - 이번 주에 새롭게 알게 된 것
   - Actions
+    - 다음 주에 우리가 할 일
 
 ## ✨ Collaboration Tools
 #### Github
