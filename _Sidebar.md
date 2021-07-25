@@ -32,7 +32,7 @@
 
 ### 🗣️ Daily Scrum
 
-- [1st Sprint](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-1)
+- [1st Sprint](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum)
 - [2nd Sprint](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-2)
 - [3rd Sprint](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3)
 - [4th Sprint](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4)
