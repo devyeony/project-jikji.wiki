@@ -19,7 +19,7 @@
 - 그 외 필요에 따라 화면 공유 기능을 통한 추가적인 회의
 #### Trello
 - Github Projects와 비슷한 기능을 하며 Jira와 같이 많이 쓰이는 협업 툴
-- Github Issues와 연결하여 프로젝트 진행 과정을 관리하기 위해 스크럼 보드로는 Github Projects 사용
+- 스크럼 보드로는 Github Projects 사용
 - Trello는 [Sprint Retrospective 항목](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-Sprint-Retrospective)에서 언급했듯이 매주 스프린트를 끝내고 4Ls Retrospective로 활용
 #### Notion
 - 마크다운 문법을 사용하며 다양한 템플릿을 제공함
