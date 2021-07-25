@@ -1,3 +1,5 @@
+## ✨ Project Schedule
+
 ## ✨ Daily Scrum
 - 매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유
 
