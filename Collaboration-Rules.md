@@ -2,6 +2,10 @@
 
 ## ✨ Daily Scrum
 - 매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유
+- 매일 아침마다 Github Projects를 보고 오늘 내가 할 일을 계획한다.
+  - This Week에 적힌 이번 주에 해야 할 일들을 확인한다.
+  - 그 중 오늘 내가 할 일들을 선택하고 In Progress로 옮긴다.
+  - 완료되면 Done으로 옮긴다.()
 
 ## ✨ Sprint Retrospective
 - 스프린트는 1주일 단위로 한다.
@@ -20,6 +24,10 @@
     - 이번 주에 배운 것
   - Actions
     - 다음 주에 우리가 할 일
+- 스프린트 회고가 끝나면 Github Projects에 다음 주에 할 일들을 정리한다.
+  - Backlog에 추가적으로 할 일들을 작성한다.
+    - 스프린트 중간에도 (당장은 아니지만 나중에) 할 일이 생기면 언제든지 Backlog에 추가할 수 있다.
+  - Backlog에 있는 일들 중에서 다음 주에 할 일들을 This Week로 옮겨놓고 Convert to issue
 
 ## ✨ Collaboration Tools
 #### Github
