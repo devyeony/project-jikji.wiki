@@ -25,7 +25,7 @@
 - Issues 및 Projects
   - [Daily Scrum 항목](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-Daily-Scrum) 참고
 - Wiki
-  - 
+  - 스프린트 과정, 팀 규칙을 기록하는 프로젝트 아카이브로 활용
 #### Slack
 - 업무 관련 메신저로 활용
 - 간단한 공유한 사항은 우선 슬랙에 작성하고 추후 위키에 정리
