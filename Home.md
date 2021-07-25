@@ -18,14 +18,19 @@
 |[8/16](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3#-day-15--2021년-8월-16일)|[8/17](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3#-day-16--2021년-8월-17일)|[8/18](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3#-day-17--2021년-8월-18일)|[8/19](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3#-day-18--2021년-8월-19일)|[8/20](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3#-day-19--2021년-8월-20일)|[8/21](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3#-day-20--2021년-8월-21일)|[8/22](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-3#-day-21--2021년-8월-22일)|
 |[8/23](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4#-day-22--2021년-8월-23일)|[8/24](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4#-day-23--2021년-8월-24일)|[8/25](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4#-day-24--2021년-8월-25일)|[8/26](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4#-day-25--2021년-8월-26일)|[8/27](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4#-day-26--2021년-8월-27일)|[8/28](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4#-day-27--2021년-8월-28일)|[8/29](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-4#-day-28--2021년-8월-29일)|
 |[8/30](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-5#-day-29--2021년-8월-30일)|[8/31](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-5#-day-30--2021년-8월-31일)|[9/1](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-5#-day-31--2021년-9월-1일)|[9/2](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-5#-day-32--2021년-9월-2일)|[9/3](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-5#-day-33--2021년-9월-3일)|[9/4](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-5#-day-34--2021년-9월-4일)|[9/5](https://github.com/devyeony/spring-react-project/wiki/Daily-Scrum-Week-5#-day-35--2021년-9월-5일)|
+|[9/6]|[9/7]|[9/8]|[9/9]|[9/10]|[9/11]|[9/12]|
+|[9/13]|[9/14]|[9/15]|[9/16]|[9/17]|[9/18]|[9/19]|
+|[9/20]|[9/21]|[9/22]|[9/23]|[9/24]|[9/25]|[9/26]|
 
 ---
 ### ✨ **Sprint Retrospective**
-스프린트(단위:1주일)가 끝날 때마다 4Ls Retrospective로 이번 주 회고 및 다음 주 계획
+스프린트(기본 단위:1주, 첫번째 스프린트만 3주)가 끝날 때마다 4Ls Retrospective로 이번 주 회고 및 다음 주 계획
+
 |스프린트|기간|
 |---|---|
-|1주차|[2021년 8월 2일-2021년 8월 8일](https://trello.com/b/3NriI4G8)|
-|2주차|[2021년 8월 9일-2021년 8월 15일](https://trello.com/b/H4SrYd7Z)|
-|3주차|[2021년 8월 16일-2021년 8월 22일](https://trello.com/b/818MtZit)|
-|4주차|[2021년 8월 23일-2021년 8월 29일](https://trello.com/b/fkm85m4B)|
-|5주차|[2021년 8월 30일-2021년 9월 5일](https://trello.com/b/iq3g8Znw)|
+|1st|[2021년 8월 2일-2021년 8월 22일](https://trello.com/b/3NriI4G8)|
+|2nd|[2021년 8월 23일-2021년 8월 29일](https://trello.com/b/H4SrYd7Z)|
+|3rd|[2021년 8월 30일-2021년 9월 5일](https://trello.com/b/818MtZit)|
+|4th|[2021년 9월 6일-2021년 9월 12일](https://trello.com/b/fkm85m4B)|
+|5th|[2021년 9월 13일-2021년 9월 19일](https://trello.com/b/iq3g8Znw)|
+|6th|[2021년 9월 20일-2021년 9월 26일](https://trello.com/b/iq3g8Znw)|
