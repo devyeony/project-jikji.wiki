@@ -6,10 +6,21 @@
 
 ## ✨ 협업 관리 툴
 #### Github
-  - 참고
-    - [Github를 이용해서 Project Management 하는 방법 및 전체적인 프로세스](https://github.com/cheese10yun/github-project-management)
+- 참고
+  - [Github를 이용해서 Project Management 하는 방법 및 전체적인 프로세스](https://github.com/cheese10yun/github-project-management)
+- Issues
+- Projects
+- Wiki
 #### Slack
+- 업무 관련 메신저로 활용
+- 간단한 공유한 사항은 우선 슬랙에 작성하고 추후 위키에 정리
+- 깃허브와 연동하여 issues, pulls, commits, releases, deployments 알림
 #### Google Meet
+- 스프린트 회고시 구글밋을 활용하여 원격 화상 회의
+- 그 외 필요에 따라 화면 공유 기능을 통한 추가적인 회의
 #### Trello
+- Github Projects와 비슷한 기능을 하며 Jira와 같이 많이 쓰이는 협업 툴
+- Issues와 연결하여 프로젝트 진행 과정을 관리하기 위해 스크럼 보드로는 Github Projects 사용
+- Trello는 [스프린트 회고 항목]()에서 언급했듯이 매주 스프린트를 끝내고 4Ls Retrospective로 활용
 #### Figma
 #### 노션? 구글 스프레드시트
