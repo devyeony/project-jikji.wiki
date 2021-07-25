@@ -19,13 +19,13 @@
   - Actions
     - 다음 주에 우리가 할 일
 
-
 ## ✨ Collaboration Tools
 #### Github
 - [Github를 활용하여 Project Management 하는 방법 및 전체적인 프로세스](https://github.com/cheese10yun/github-project-management)
 - Issues 및 Projects
   - [Daily Scrum 항목](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-Daily-Scrum) 참고
 - Wiki
+  - 
 #### Slack
 - 업무 관련 메신저로 활용
 - 간단한 공유한 사항은 우선 슬랙에 작성하고 추후 위키에 정리
