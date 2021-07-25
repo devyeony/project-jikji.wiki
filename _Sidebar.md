@@ -33,9 +33,9 @@
 ### 🗣️ Daily Scrum
 
 - [1st Sprint](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum)
-  - [Week 1](https://github.com/devyeony/spring-react-project/wiki/Editing-1st-Sprint-:-Daily-Scrum-(Week-1))
-  - [Week 2](https://github.com/devyeony/spring-react-project/wiki/Editing-1st-Sprint-:-Daily-Scrum-(Week-2))
-  - [Week 3](https://github.com/devyeony/spring-react-project/wiki/Editing-1st-Sprint-:-Daily-Scrum-(Week-3))
+  - [Week 1](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-1))
+  - [Week 2](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-2))
+  - [Week 3](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-3))
 - [2nd Sprint](https://github.com/devyeony/spring-react-project/wiki/2nd-Sprint-:-Daily-Scrum)
 - [3rd Sprint](https://github.com/devyeony/spring-react-project/wiki/3rd-Sprint-:-Daily-Scrum)
 - [4th Sprint](https://github.com/devyeony/spring-react-project/wiki/4th-Sprint-:-Daily-Scrum)
