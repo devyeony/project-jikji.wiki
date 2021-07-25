@@ -33,4 +33,4 @@
 |3rd|[2021년 8월 30일-2021년 9월 5일](https://trello.com/b/818MtZit)|
 |4th|[2021년 9월 6일-2021년 9월 12일](https://trello.com/b/fkm85m4B)|
 |5th|[2021년 9월 13일-2021년 9월 19일](https://trello.com/b/iq3g8Znw)|
-|6th|[2021년 9월 20일-2021년 9월 26일](https://trello.com/b/iq3g8Znw)|
+|6th|[2021년 9월 20일-2021년 9월 26일](https://trello.com/b/47N8qHpb)|
