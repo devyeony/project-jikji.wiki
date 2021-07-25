@@ -21,6 +21,6 @@
 #### Trello
 - Github Projects와 비슷한 기능을 하며 Jira와 같이 많이 쓰이는 협업 툴
 - Issues와 연결하여 프로젝트 진행 과정을 관리하기 위해 스크럼 보드로는 Github Projects 사용
-- Trello는 [스프린트 회고 항목]()에서 언급했듯이 매주 스프린트를 끝내고 4Ls Retrospective로 활용
+- Trello는 [스프린트 회고 항목](https://github.com/devyeony/spring-react-project/wiki/Cooperation-Rules#-스프린트-회고)에서 언급했듯이 매주 스프린트를 끝내고 4Ls Retrospective로 활용
 #### Figma
 #### 노션? 구글 스프레드시트
