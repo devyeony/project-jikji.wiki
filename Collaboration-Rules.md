@@ -6,14 +6,14 @@
 ## ✨ Daily Scrum
 - 매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유한다.
 - 매일 아침마다 Github Projects를 보고 오늘 내가 할 일을 계획한다.
-  - To do에 적힌 내가 해야 할 일들을 확인한다.
-  - 그 중 오늘 내가 할 일들을 선택하고 In progress로 옮긴다.
-  - 완료되면 Done으로 옮긴다.
+  - To do에 적힌 이슈들을 확인한다.
+  - 그 중 오늘 내가 해결할 이슈들을 선택하고 In progress로 옮긴다.
+  - 이슈가 완료되면 Done으로 옮긴다.
     - 이슈가 닫히거나 Pull Request 후 기존 프로젝트에 병합되면 자동으로 Done으로 이동된다.
 
 ## ✨ Sprint Retrospective
 - 매주 일요일 #시에 Google Meet으로 원격 화상 회의를 하며 스프린트를 회고한다.
-- 남아있는 Issue를 확인하며 종료된 Issue는 Close한다.
+- Issues에서 남아있는 이슈를 확인하며 종료된 이슈는 Close한다.
 - 스프린트 회고시 Trello를 활용하여 [4Ls Retrospective](https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique) 방식으로 한다.
   - Milestones
     - 이번 주에 있었던/했던 일
