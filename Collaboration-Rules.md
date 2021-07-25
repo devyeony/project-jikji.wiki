@@ -13,7 +13,7 @@
   - Loathed
     - 이번 주에 나를 열 받게 한 일
   - Longed For
-    - ㅇ
+    - 이번 주에 내가 원했던 일
   - Learned
     - 이번 주에 배운 일
   - Actions
