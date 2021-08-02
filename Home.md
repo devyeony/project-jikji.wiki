@@ -1,10 +1,18 @@
+## 프로젝트 직지의 Wiki  
+<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/16d09de7-6676-47c6-8f95-8701dae2d9ae/girl-2604837_1920.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210802%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210802T180934Z&X-Amz-Expires=86400&X-Amz-Signature=c30d251d5c70dd6cbb2778399d6618bc3c3037d07667148505f368bf880a148a&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22girl-2604837_1920.jpg%22" width="40%">
+
+---
 ### ✨ **Intro**
 #### 프로젝트 직지(Project Jikji)
 - [프로젝트 구텐베르크(Project Gutenberg)](https://www.gutenberg.org/)는 1971년 미국인 마이클 하트가 시작한 프로젝트로, 인류의 가치 있는 서적을 전자화해 저장, 배포하는 것을 목적으로 한다.
 - 프로젝트 구텐베르크는 대부분의 서적이 영문으로 되어 있어 한국어 독자로서는 접근성이 떨어지는 편이다. 프로젝트 구텐베르크가 집단 지성을 모아 가상 도서관을 구축했듯이 집단 지성을 모아 프로젝트 구텐베르크의 한국어 번역 플랫폼을 구축하면 어떨까 하는 생각에서 출발하였다.
 - 인쇄술을 대중화시킨 요하네스 구텐베르크의 이름에서 따온 프로젝트 구텐베르크처럼, **프로젝트 직지**는 <u>구텐베르크 성서보다 78년 앞서 간행된 직지심체요절</u>에서 따왔다.
+
 ---
 ### ✨ **Team**
+#### 더 리더스( The Readers / The Leaders )
+
+
 ---
 ### ✨ **Member**
 |Backend, DB, Server|Frontend, UX/UI|
