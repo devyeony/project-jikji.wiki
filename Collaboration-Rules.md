@@ -12,7 +12,7 @@
     - 이슈가 닫히거나 Pull Request 후 기존 프로젝트에 병합되면 자동으로 Done으로 이동된다.
 
 ## ✨ Sprint Retrospective
-- 매주 일요일 #시에 Google Meet으로 원격 화상 회의를 하며 스프린트를 회고한다.
+- 매주 일요일 오후 8시에 Google Meet으로 원격 화상 회의를 하며 스프린트를 회고한다.
 - Issues에서 남아있는 이슈를 확인하며 종료된 이슈는 Close한다.
 - 스프린트 회고시 Trello를 활용하여 [4Ls Retrospective](https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique) 방식으로 한다.
   - Milestones
