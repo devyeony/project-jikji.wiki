@@ -5,7 +5,7 @@
 ### ✨ **Member**
 |Backend, DB, Server|Frontend, UX/UI|
 |:---:|:---:|
-|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/445ff0ec-515f-4502-95df-3c78a077fd42/54801793.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210725%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210725T082901Z&X-Amz-Expires=86400&X-Amz-Signature=f65c673324913539e5de64dadcbd356233f1123ae1a8333ca21ccc59c2f68a43&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%2254801793.png%22" width="200px">|Minseo-Gang|
+|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/445ff0ec-515f-4502-95df-3c78a077fd42/54801793.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210802%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210802T105227Z&X-Amz-Expires=86400&X-Amz-Signature=a603e8495e409e17f7ad01943935138b3173e2fcd65626d5d134c1cb631f4781&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%2254801793.png%22" width="200px">|Minseo-Gang|
 |김연희([@devyeony](https://github.com/devyeony))|강민서([@Minseo-Gang](https://github.com/Minseo-Gang))|
 
 ---
