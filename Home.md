@@ -4,16 +4,16 @@
 ---
 ### ✨ **Intro**
 #### 프로젝트 직지(Project Jikji)
-- [프로젝트 구텐베르크(Project Gutenberg)](https://www.gutenberg.org/)는 1971년 미국인 마이클 하트가 시작한 프로젝트로, 인류의 가치 있는 서적을 전자화해 저장, 배포하는 것을 목적으로 한다.
-- 프로젝트 구텐베르크는 대부분의 서적이 영문으로 되어 있어 한국어 독자로서는 접근성이 떨어지는 편이다. 
-- 프로젝트 구텐베르크가 집단 지성을 모아 가상 도서관을 구축했듯이 집단 지성을 모아 프로젝트 구텐베르크의 한국어 번역 플랫폼을 구축하면 어떨까 하는 생각에서 출발하였다.
-- 인쇄술을 대중화시킨 요하네스 구텐베르크의 이름에서 따온 프로젝트 구텐베르크처럼, **프로젝트 직지**는 <u>구텐베르크 성서보다 78년 앞서 간행된 직지심체요절</u>에서 따왔다.
+- [프로젝트 구텐베르크(Project Gutenberg)](https://www.gutenberg.org/)는 1971년 미국인 마이클 하트가 시작한 프로젝트로, 인류의 가치 있는 서적을 전자화해 저장, 배포하는 것을 목적으로 합니다.
+- 프로젝트 구텐베르크는 대부분의 서적이 영문으로 되어 있어 한국어 독자로서는 접근성이 떨어지는 편입니다.
+- 프로젝트 구텐베르크가 집단 지성을 모아 가상 도서관을 구축했듯이 집단 지성을 모아 프로젝트 구텐베르크의 한국어 번역 플랫폼을 구축하면 어떨까 하는 생각에서 출발했습니다.
+- 인쇄술을 대중화시킨 요하네스 구텐베르크의 이름에서 따온 프로젝트 구텐베르크처럼, **프로젝트 직지**는 <u>구텐베르크 성서보다 78년 앞서 간행된 직지심체요절</u>에서 따왔습니다.
 
 ---
 ### ✨ **Team**
 #### 더 리더스( The Readers / The Leaders )
-- 프로젝트 직지는 <u>책 읽는 사람들(The Readers)</u>을 위해 <u>적극적으로 나서는 사람들(The Leaders)</u>이 주도한다.
-- 따라서, 팀명 더 리더스는 The Readers와 The Leaders의 의미를 동시에 가진다.
+- 프로젝트 직지는 <u>책 읽는 사람들(The Readers)</u>을 위해 <u>적극적으로 나서는 사람들(The Leaders)</u>이 주도합니다.
+- 따라서, 팀명 더 리더스는 The Readers와 The Leaders의 의미를 동시에 가집니다.
 
 ---
 ### ✨ **Member**
@@ -24,7 +24,7 @@
 
 ---
 ### ✨ **Daily Scrum**
-매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유
+매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유합니다.
 |월|화|수|목|금|토|일|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[8/2](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-1)#-day-1--2021년-8월-2일)|[8/3](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-1)#-day-2--2021년-8월-3일)|[8/4](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-1)#-day-3--2021년-8월-4일)|[8/5](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-1)#-day-4--2021년-8월-5일)|[8/6](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-1)#-day-5--2021년-8월-6일)|[8/7](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-1)#-day-6--2021년-8월-7일)|[8/8](https://github.com/devyeony/spring-react-project/wiki/1st-Sprint-:-Daily-Scrum-(Week-1)#-day-7--2021년-8월-8일)|
@@ -38,7 +38,7 @@
 
 ---
 ### ✨ **Sprint Retrospective**
-스프린트(기본 단위:1주, 첫번째 스프린트만 3주)가 끝날 때마다 4Ls Retrospective로 이번 주 회고 및 다음 주 계획
+스프린트(기본 단위:1주, 첫번째 스프린트만 3주)가 끝날 때마다 4Ls Retrospective로 이번 주를 회고하고 및 다음 주를 계획합니다.
 
 |스프린트|기간|
 |---|---|
