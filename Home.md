@@ -12,7 +12,7 @@
 ---
 ### ✨ **Team**
 #### 더 리더스( The Readers / The Leaders )
-- 프로젝트 직지는 <u>책 읽는 사람들(The Readers)</u>을 위해 <u>적극적으로 나서는 사람들(The Leaders)</u>이 주도합니다.
+- 프로젝트 직지는 <u>책 읽는 사람들(The Readers)</u>을 위해 <u>적극적으로 나서는 사람들(The Leaders)</u>이 시작했습니다.
 - 따라서, 팀명 더 리더스는 The Readers와 The Leaders의 의미를 동시에 가집니다.
 
 ---
