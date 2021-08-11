@@ -15,13 +15,13 @@
     - **develop branch**
         - 현재 개발이 완료된 상태와 일치하는 브랜치
         - 다음 릴리즈를 위해 언제든지 배포될 수 있는 상태
-        - develop branch에서 commit하고 main으로 push 하면 CI/CD가 이루어짐
+        - develop에서 commit하고 main으로 push 하면 CI/CD가 이루어짐
     - **feature branch**
         - 기능을 추가하거나 이슈를 해결하기 위한 브랜치
         - 새롭게 브랜치를 생성할 때 다음과 같은 이름으로 생성
             - ex) feature/ISSUE-97
-        - Pull Request 후 코드 리뷰를 받으면 최신 develop 브랜치에 merge 
-        - 관련된 모든 작업이 완료되면 해당 feature 브랜치를 삭제
+        - Pull Request 후 코드 리뷰를 받으면 최신 develop에 merge 
+        - 관련된 모든 작업이 완료되면 해당 feature를 삭제
 
 ## **✨ Commit Rules**
 
