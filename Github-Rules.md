@@ -18,9 +18,10 @@
         - develop branch에서 commit하고 main으로 push 하면 CI/CD가 이루어짐
     - **feature branch**
         - 기능을 추가하거나 이슈를 해결하기 위한 브랜치
-        - 새롭게 브랜치를 생성할 때 다음과 같은 이름으로 생성한다.
+        - 새롭게 브랜치를 생성할 때 다음과 같은 이름으로 생성
             - ex) feature/ISSUE-97
-        - 작업이 끝나면 Pull Request 후 코드 리뷰를 받고 최신 develop에 merge 한 후 해당 feature 브랜치는 삭제한다.
+        - Pull Request 후 코드 리뷰를 받으면 최신 develop 브랜치에 merge 
+        - 관련된 모든 작업이 완료되면 해당 feature 브랜치를 삭제
 
 ## **✨ Commit Rules**
 
