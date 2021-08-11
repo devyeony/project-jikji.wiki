@@ -20,7 +20,7 @@
         - 기능을 추가하거나 이슈를 해결하기 위한 브랜치
         - 새롭게 브랜치를 생성할 때 다음과 같은 이름으로 생성한다.
             - ex) feature/ISSUE-97
-        - 작업이 끝나면 최신 develop에 merge 한다
+        - 작업이 끝나면 Pull Request 후 코드 리뷰를 받고 최신 develop에 merge 한 후 해당 feature 브랜치는 삭제한다.
 
 ## **✨ Commit Rules**
 
