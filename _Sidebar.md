@@ -57,6 +57,9 @@
 
 ### 🔧 Tech Sharing
 
--
+- Server
+  - AWS
+  - CI/CD
+- Develop
 
 ---
