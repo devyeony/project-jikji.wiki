@@ -49,9 +49,11 @@
 #### 📌 김연희
 
 - 어제 한 일
-  - 브랜치 전략에 대해 공부하고 위키에 정리
+  - 브랜치 전략에 대해 공부하고 위키에 정리 및 슬랙에 Git Flow 개념 공유
     - 브랜치 전략 중에서 Git Flow를 사용해야겠다고 막연히 생각했는데, Git Flow를 그대로 따르면 CI/CD가 번거로워질 수 있다는 걸 알게 됨
     - Git Flow를 준수하되 main, develop, feature 브랜치만 사용하는 방향으로 가야 할 것 같다.
+  - [위키에 사용되는 이미지를 위한 경로](https://github.com/devyeony/project-jikji/tree/main/.github/IMAGE/wiki/main)를 따로 팠음 
+    - 추후 스크린샷 이미지도 IMAGE 디렉터리에 업로드 예정
 - 오늘 할 일
   - 위키에서 Github Rules 이어서 작성하기
     - Issue Management 부분 완료하기. 이슈 작성 방법 정리.
