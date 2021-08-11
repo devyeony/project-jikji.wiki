@@ -35,7 +35,7 @@
 #### Github
 - [Github를 활용하여 Project Management 하는 방법 및 전체적인 프로세스](https://github.com/cheese10yun/github-project-management)
 - Issues 및 Projects
-  - [Daily Scrum 항목](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-Daily-Scrum)과 [Sprint Retrospective](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-sprint-retrospective) 참고
+  - [Daily Scrum](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-Daily-Scrum)과 [Sprint Retrospective](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-sprint-retrospective) 참고
 - Wiki
   - 스프린트 과정, 팀 규칙을 기록하는 프로젝트 아카이브로 활용
 #### Slack
