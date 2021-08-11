@@ -1,5 +1,5 @@
 ## 프로젝트 직지의 Wiki  
-<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/16d09de7-6676-47c6-8f95-8701dae2d9ae/girl-2604837_1920.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210811%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210811T141741Z&X-Amz-Expires=86400&X-Amz-Signature=8a8af6bc9b236b06a794174bbb4c2d84d056957180084ddb7e389de7ab72abf5&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22girl-2604837_1920.jpg%22" width="50%">
+<img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/wiki_main_img.jpg" width="50%">
 
 ---
 ### ✨ **Intro**
@@ -19,7 +19,7 @@
 ### ✨ **Member**
 |Backend, DB, Server|Frontend, UX/UI|
 |:---:|:---:|
-|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/445ff0ec-515f-4502-95df-3c78a077fd42/54801793.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210802%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210802T105227Z&X-Amz-Expires=86400&X-Amz-Signature=a603e8495e409e17f7ad01943935138b3173e2fcd65626d5d134c1cb631f4781&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%2254801793.png%22" width="200px">|Minseo-Gang|
+|<img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/devyeony_img.png" width="200px">|Minseo-Gang|
 |김연희([@devyeony](https://github.com/devyeony))|강민서([@Minseo-Gang](https://github.com/Minseo-Gang))|
 
 ---
