@@ -1,5 +1,5 @@
 ## 프로젝트 직지의 Wiki  
-<img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/wiki_main_img.jpg" width="50%">
+<img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/wiki/main/main_img.jpg" width="50%">
 
 ---
 ### ✨ **Intro**
