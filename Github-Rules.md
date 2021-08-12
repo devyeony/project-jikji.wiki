@@ -5,7 +5,7 @@
 ## **✨ Branch Strategy**
 
 - Git Flow 관련 참고 자료
-    - [우아한 형제들 기술 블로그 - 우린 Git-flow를 사용하고 있어요](https://techblog.woowahan.com/2553/)
+  - [GitFlow? 들어도 봤고, 쓰고도 있는데...](https://blog.gangnamunni.com/post/understanding_git_flow/)
 - Branch 전략
     - 관리해야 할 브랜치가 많으면 통합이 어렵고 배포를 드물게 하게 되는 단점이 있음
     - 따라서 기본적으로 Git Flow를 따르되  CI/CD를 고려하여 release, hotfix 브랜치는 사용하지 않고 아래 3개의 브랜치를 사용함.
