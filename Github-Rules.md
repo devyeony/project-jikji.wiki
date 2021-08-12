@@ -48,7 +48,7 @@
         - 새롭게 브랜치를 생성할 때 다음과 같은 이름으로 생성
             - ex) feature/ISSUE-97
         - Pull Request 후 코드 리뷰를 받으면 최신 develop에 merge 
-        - 관련된 모든 작업이 완료되면 해당 feature를 삭제
+        - 관련된 모든 작업이 완료되면 해당 feature를 삭제하고 해당 이슈 또한 Close 처리
 
 ## **✨ Commit Rules**
 
