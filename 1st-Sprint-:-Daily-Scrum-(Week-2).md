@@ -73,9 +73,10 @@
 #### 📌 김연희
 
 - 어제 한 일
-  - Github Rules에서 Issue Management 부분 완료
+  - 위키 Github Rules에서 Issue Management 부분 작성 완료
     - 이슈 라벨링 분류. 실제로 프로젝트를 하다 보면 라벨이 조금씩 변경될지도.
 - 오늘 할 일
+  - 위키 Github Rules에서 Commit Rules, Pull Request 부분 작성
   - 오후 8시 화면설계 Google Meet 회의
 
 #### 📌 강민서
