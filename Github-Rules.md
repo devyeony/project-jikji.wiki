@@ -12,6 +12,7 @@
   - `💡 Feature` : 기능 추가
   - `🚀 Test` : 테스트 코드 작성
   - `🌈 Refactor` : 코드 리팩토링
+  - `✨ Style` : 스타일만 변경
   - `🚨 Bug` : 고쳐야 할 버그
 - **Projects** : 이슈를 해당되는 Projects Board와 연결
   - `Common` : 공통사항 관련 스크럼 보드
