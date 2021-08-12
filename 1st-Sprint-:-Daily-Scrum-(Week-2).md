@@ -73,6 +73,7 @@
 #### 📌 김연희
 
 - 어제 한 일
+  - 이슈에서 Labels, Milestones 추가
   - 위키 Github Rules에서 Issue Management 부분 작성 완료
     - 이슈 라벨링 분류. 실제로 프로젝트를 하다 보면 라벨이 조금씩 변경될지도.
 - 오늘 할 일
