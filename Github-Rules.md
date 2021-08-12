@@ -1,7 +1,7 @@
 ## **✨ Issue Management**
 
-- 미리 작성해둔 이슈 템플릿을 통해 새롭게 이슈를 작성한다.
-- **Assignees** : 해당 이슈 담당자를 등록
+- 미리 작성해둔 이슈 템플릿을 바탕으로 새롭게 이슈를 작성한다.
+- **Assignees** : 관련된 담당자에게 이슈를 할당
 - **Labels** : 이슈와 관련된 라벨을 붙임(중복선택 가능)
   - `📐 Design` : 설계
   - `📜 Documents` : 문서 관리
@@ -13,7 +13,7 @@
   - `🚀 Test` : 테스트 코드 작성
   - `🌈 Refactor` : 코드 리팩토링
   - `🚨 Bug` : 고쳐야 할 버그
-- **Projects** : 이슈를 해당되는 Projects와 연결
+- **Projects** : 이슈를 해당되는 Projects Board와 연결
   - `Common` : 공통사항 관련 스크럼 보드
   - `Frontend` : 프론트엔드 관련 스크럼 보드
   - `Backend` : 백엔드 관련 스크럼 보드
