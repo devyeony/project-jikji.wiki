@@ -1,6 +1,11 @@
 ## **✨ Issue Management**
 
-- 이슈 템플릿, 라벨링
+- 미리 작성해둔 이슈 템플릿을 통해 새롭게 이슈를 작성한다.
+- Assignees
+- Labels
+- Projects
+- Milestone
+- Linked pull requests
 
 ## **✨ Branch Strategy**
 
