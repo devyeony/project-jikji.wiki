@@ -1,37 +1,37 @@
 ## **✨ Issue Management**
 
 - 미리 작성해둔 이슈 템플릿을 통해 새롭게 이슈를 작성한다.
-- Assignees
-- Labels
-  - 📐 Design : 설계
-  - 📜 Documents : 문서 관리
-  - ⚙️ Setting : 개발 환경 및 배포 설정
-  - 🏠 Build : 새로운 라이브러리 혹은 패키지 설치
-  - 🔎 Frontend : 프론트엔드 관련
-  - 🔬 Backend : 백엔드 관련
-  - 💡 Feature : 기능 추가
-  - 🚀 Test : 테스트 코드 작성
-  - 🌈 Refactor : 코드 리팩토링
-  - 🚨 Bug : 고쳐야 할 버그
-- Projects
-- Milestone
-- Linked pull requests
+- **Assignees**
+- **Labels** : 이슈와 관련된 라벨을 붙인다(중복선택 가능)
+  - `📐 Design` : 설계
+  - `📜 Documents` : 문서 관리
+  - `⚙️ Setting` : 개발 환경 및 배포 설정
+  - `🏠 Build` : 새로운 라이브러리 혹은 패키지 설치
+  - `🔎 Frontend` : 프론트엔드 관련
+  - `🔬 Backend` : 백엔드 관련
+  - `💡 Feature` : 기능 추가
+  - `🚀 Test` : 테스트 코드 작성
+  - `🌈 Refactor` : 코드 리팩토링
+  - `🚨 Bug` : 고쳐야 할 버그
+- **Projects**
+- **Milestone**
+- **Linked pull requests**
 
 ## **✨ Branch Strategy**
 
 - Git Flow 관련 참고 자료
   - [GitFlow? 들어도 봤고, 쓰고도 있는데...](https://blog.gangnamunni.com/post/understanding_git_flow/)
-- Branch 전략
+- **Branch 전략**
     - 관리해야 할 브랜치가 많으면 통합이 어렵고 배포를 드물게 하게 되는 단점이 있음
     - 따라서 기본적으로 Git Flow를 따르되  CI/CD를 고려하여 release, hotfix 브랜치는 사용하지 않고 아래 3개의 브랜치를 사용함.
-    - **main branch**
+    - `main`
         - 현재 서비스 중인 제품의 상태와 일치하는 브랜치
         - 브랜치 이름으로 주종 관계를 암시하는 master 대신 main 사용함
-    - **develop branch**
+    - `develop`
         - 현재 개발이 완료된 상태와 일치하는 브랜치
         - 다음 릴리즈를 위해 언제든지 배포될 수 있는 상태
         - develop에서 commit하고 main으로 push 하면 CI/CD가 이루어짐
-    - **feature branch**
+    - `feature`
         - 기능을 추가하거나 이슈를 해결하기 위한 브랜치
         - 새롭게 브랜치를 생성할 때 다음과 같은 이름으로 생성
             - ex) feature/ISSUE-97
