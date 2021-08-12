@@ -3,6 +3,16 @@
 - 미리 작성해둔 이슈 템플릿을 통해 새롭게 이슈를 작성한다.
 - Assignees
 - Labels
+  - 📐 Design : 설계
+  - 📜 Documents : 문서 관리
+  - ⚙️ Setting : 개발 환경 및 배포 설정
+  - 🏠 Build : 새로운 라이브러리 혹은 패키지 설치
+  - 🔎 Frontend : 프론트엔드 관련
+  - 🔬 Backend : 백엔드 관련
+  - 💡 Feature : 기능 추가
+  - 🚀 Test : 테스트 코드 작성
+  - 🌈 Refactor : 코드 리팩토링
+  - 🚨 Bug : 고쳐야 할 버그
 - Projects
 - Milestone
 - Linked pull requests
