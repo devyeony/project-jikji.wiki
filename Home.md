@@ -19,7 +19,7 @@
 ### ✨ **Member**
 |Backend, DB, Server|Frontend, UX/UI|
 |:---:|:---:|
-|<img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/wiki/main/devyeony_img.png" width="200px">|Minseo-Gang|
+|<img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/wiki/main/devyeony_img.png" width="200px">|![캡처](https://user-images.githubusercontent.com/79182956/129289034-87347376-c6b1-4a36-bed6-79997b0ae3e7.JPG)|
 |김연희([@devyeony](https://github.com/devyeony))|강민서([@Minseo-Gang](https://github.com/Minseo-Gang))|
 
 ---
