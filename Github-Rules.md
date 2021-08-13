@@ -19,6 +19,7 @@
   - `🌈 Refactor` : 코드 리팩토링
   - `✨ Style` : 스타일만 수정
   - `🚨 Bug` : 고쳐야 할 버그
+  - `🍿 etc` : 기타
 
 - **Projects** : 이슈를 해당되는 Projects Board와 연결
   - `Common` : 공통사항 관련 스크럼 보드
