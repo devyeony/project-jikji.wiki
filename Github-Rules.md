@@ -1,6 +1,6 @@
 ## **✨ Issue Management**
 
-- 미리 작성해둔 **Issue Template**을 바탕으로 새롭게 이슈를 작성한다.
+- 미리 작성해둔 **Issue Template**을 바탕으로 이슈를 작성한다.
   - `✏️ Description` : 이슈에 대한 설명 작성
   - `🗓️ Goal` : 이슈를 해결할 기간을 명시
   - `✔️ Progress` : 이슈를 세분화하여 체크박스와 함께 진행상황을 확인할 수 있도록 함  
