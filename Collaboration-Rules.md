@@ -15,17 +15,17 @@
 - 매주 일요일 오후 8시에 Google Meet으로 원격 화상 회의를 하며 스프린트를 회고한다.
 - Issues에서 남아있는 이슈를 확인하며 종료된 이슈는 Close한다.
 - 스프린트 회고시 Trello를 활용하여 [4Ls Retrospective](https://www.atlassian.com/team-playbook/plays/4-ls-retrospective-technique) 방식으로 한다.
-  - Milestones
+  - `Milestones`
     - 이번 주에 있었던/했던 일
-  - Loved
+  - `Loved`
     - 이번 주에 좋았던 것
-  - Loathed
+  - `Loathed`
     - 이번 주에 나를 열 받게 한 것
-  - Longed For
+  - `Longed For`
     - 이번 주에 내가 원했던 것
-  - Learned
+  - `Learned`
     - 이번 주에 배운 것
-  - Actions
+  - `Actions`
     - 다음 주에 우리가 할 일
 - 스프린트 회고가 끝나면 다음 주에 할 일들을 정리한다.
   - Issues에 할 일들을 작성한다.
@@ -34,9 +34,9 @@
 ## ✨ Collaboration Tools
 #### Github
 - [Github를 활용하여 Project Management 하는 방법 및 전체적인 프로세스](https://github.com/cheese10yun/github-project-management)
-- Issues 및 Projects
+- `Issues` 및 `Projects`
   - [Daily Scrum 항목](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-Daily-Scrum)과 [Sprint Retrospective 항목](https://github.com/devyeony/spring-react-project/wiki/Collaboration-Rules#-sprint-retrospective) 참고
-- Wiki
+- `Wiki`
   - 스프린트 과정, 팀 규칙을 기록하는 프로젝트 아카이브로 활용
 #### Slack
 - 업무 관련 메신저로 활용
