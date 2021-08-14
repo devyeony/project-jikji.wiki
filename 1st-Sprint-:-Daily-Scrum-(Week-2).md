@@ -94,9 +94,14 @@
 #### 📌 김연희
 
 - 어제 한 일
-  - [내용]
+  - 오후 8시 화면설계 Google Meet 회의
+    - Figma로 설계된 화면을 보면서 검토 및 보충할 점들 논의
+  - 이슈 생성
+    - 협업 프로세스 수립 및 규칙 제정
+    - AWS 서버 구축
+    - DB 모델링
 - 오늘 할 일
-  - [내용]
+  - 위키 Github Rules에서 Commit Message Style Guide, Pull Request 부분 작성
 
 #### 📌 강민서
 
@@ -110,7 +115,10 @@
 #### 📌 김연희
 
 - 어제 한 일
-  - [내용]
+  - Github Rules 제정 완료
+    - Pull Request Template 만들기
+    - .gitignore 파일 세팅
+    - 위키 Github Rules에서 Commit Message Style Guide, Pull Request 부분 작성 완료
 - 오늘 할 일
   - [내용]
 
