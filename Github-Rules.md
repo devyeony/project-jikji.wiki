@@ -72,4 +72,6 @@
 
 ## **✨ Pull Request**
 
+- 로컬 feature 브랜치에서 작업을 하고 원격 feature 브랜치로 푸시한 뒤 Pull Request를 작성한다.
+- 
 - 미리 작성해둔 **Pull Request Template**을 바탕으로 풀 리퀘스트를 작성한다.
