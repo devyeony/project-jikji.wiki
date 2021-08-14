@@ -92,7 +92,7 @@ feat #10 - 회원정보 불러오기 기능 추가
 - **Assignees** : PR 작성자 등록
 - **Labels**, **Projects**, **Milestone** : 이슈 작성 때와 마찬가지로 해당되는 사항을 등록
 - **Linked Issues** : 관련된 이슈를 연결
-- PR이 등록되면 리뷰어는 늦어도 다음날 오전 10시 전까지 리뷰한다.
+- PR이 등록되면 리뷰어는 되도록 빠른 시간 내에 리뷰하고 늦어도 다음날 오전 10시 전까지는 리뷰한다.
   - Files changed에서 변경사항을 확인하고 Review changes에서 아래 항목을 선택해서 코드 리뷰를 한다.
   - `Comment` : 승인과 무관하게 일반적인 코멘트를 달 때 선택
   - `Approve` : merge를 승인
