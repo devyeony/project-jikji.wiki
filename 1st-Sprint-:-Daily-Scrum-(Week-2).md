@@ -122,7 +122,8 @@
     - 위키 Github Rules에서 Commit Message Style Guide, Pull Request 부분 작성 완료
   - 위키 Coding Convetion 작성
 - 오늘 할 일
-  - [내용]
+  - AWS EC2 공부
+  - AWS 서버 구축
 
 #### 📌 강민서
 
