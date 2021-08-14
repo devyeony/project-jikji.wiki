@@ -80,8 +80,16 @@ feat #10 - 회원정보 불러오기 기능 추가
 - 본문 내용2
 ```
 
-## **✨ Pull Request**
+## **✨ Pull Request(PR)**
 
-- 로컬 feature 브랜치에서 작업을 하고 원격 feature 브랜치로 푸시한 뒤 Pull Request를 작성한다.
-- 
+- 로컬 feature 브랜치에서 작업을 하고 원격 feature 브랜치로 푸시한 뒤 PR를 작성한다.
 - 미리 작성해둔 **Pull Request Template**을 바탕으로 풀 리퀘스트를 작성한다.
+
+  - `❓ Description` : 내가 보내는 PR이 무엇인지 설명
+  - `🖍️ Changes details` : 자세한 변경사항을 작성
+  - `📷 Screenshot` : 필요시 스크린샷 첨부
+- Pull Request 작성
+  - 
+- 예시
+  1. ISSUE #10과 관련하여 feature/ISSUE-10 브랜치를 생성하고 원격으로 푸시한다.
+  2. 
