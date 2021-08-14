@@ -55,10 +55,21 @@
         - Pull Request 후 코드 리뷰를 받으면 최신 develop에 merge 
         - 관련된 모든 작업이 완료되면 해당 feature를 삭제하고 해당 이슈 또한 Close 처리
 
-## **✨ Commit Rules**
-
-- 
+## **✨ Commit Message Style Guide**
+- 타입, 이슈번호와 함께 제목을 쓰며, 제목은 한글로 쓴다.(특정 이슈와 연결짓기 어려운 경우 이슈번호는 생략할 수 있다)
+- 제목 끝에 마침표를 넣지 않는다.
+- 본문을 작성할 경우 어떻게보다 무엇을, 왜에 맞춰 작성한다.
+- **Commit Message Type**
+  - `feat` : 새로운 기능 추가
+  - `fix` : 버그 수정
+  - `docs` : 문서 수정
+  - `style` : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
+  - `refactor` : 코드 리펙토링
+  - `test` : 테스트 코드, 리펙토링 테스트 코드 추가
+  - `chore` : 빌드 업무 수정, 패키지 매니저 수정
+  - `etc` : 기타
+- 예시
 
 ## **✨ Pull Request**
 
-- 풀리퀘스트 템플릿
+- 미리 작성해둔 **Pull Request Template**을 바탕으로 풀 리퀘스트를 작성한다.
