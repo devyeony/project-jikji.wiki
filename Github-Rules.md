@@ -82,14 +82,25 @@ feat #10 - 회원정보 불러오기 기능 추가
 
 ## **✨ Pull Request(PR)**
 
-- 로컬 feature 브랜치에서 작업을 하고 원격 feature 브랜치로 푸시한 뒤 PR를 작성한다.
+- 하루 작업을 마무리한 뒤 PR을 작성한다.
 - 미리 작성해둔 **Pull Request Template**을 바탕으로 풀 리퀘스트를 작성한다.
 
   - `❓ Description` : 내가 보내는 PR이 무엇인지 설명
   - `🖍️ Changes details` : 자세한 변경사항을 작성
   - `📷 Screenshot` : 필요시 스크린샷 첨부
-- Pull Request 작성
-  - 
+- **Reviewers** : 코드리뷰를 해줄 팀원 등록
+- **Assignees** : PR 작성자 등록
+- **Labels**, **Projects**, **Milestone** : 이슈 작성 때와 마찬가지로 해당되는 사항을 등록
+- **Linked Issues** : 관련된 이슈를 연결
+- PR이 등록되면 리뷰어는 늦어도 다음날 오전 10시 전까지 리뷰한다.
+  - Files changed에서 변경사항을 확인하고 Review changes에서 아래 항목을 선택해서 코드 리뷰를 한다.
+  - `Comment` : 승인과 무관하게 일반적인 코멘트를 달 때 선택
+  - `Approve` : merge를 승인
+  - `Request changes` : merge를 거절하며 변경 요청
+- 코드 리뷰가 완료되면 PR 작성자는 develop에 feature를 merge한다.
+- 해당 feature가 더 이상 필요하지 않게 되면 해당 feature 브랜치를 삭제한다. 관련 이슈가 완전히 종료되면 이슈 또한 close한다.
+- feature에서 develop로는 매일 merge하며, develop에서 main으로는 매주 일요일에 merge하고 자동 배포한다.
+
 - 예시
   1. ISSUE #10과 관련하여 feature/ISSUE-10 브랜치를 생성하고 원격으로 푸시한다.
   2. 
