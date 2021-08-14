@@ -102,6 +102,7 @@
     - DB 모델링
 - 오늘 할 일
   - 위키 Github Rules에서 Commit Message Style Guide, Pull Request 부분 작성
+  - 위키 Coding Convetion 작성
 
 #### 📌 강민서
 
@@ -119,6 +120,7 @@
     - Pull Request Template 만들기
     - .gitignore 파일 세팅
     - 위키 Github Rules에서 Commit Message Style Guide, Pull Request 부분 작성 완료
+  - 위키 Coding Convetion 작성
 - 오늘 할 일
   - [내용]
 
