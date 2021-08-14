@@ -1,10 +1,10 @@
-### Backend Coding Convention
+## ✨ Backend Coding Convention
   - 기본적으로 Google Java Style Guide를 따르되 필요에 따라 조정한다.
     - 원문 : [https://google.github.io/styleguide/javaguide.html](https://google.github.io/styleguide/javaguide.html)
     - 한국어 번역문 : [https://velog.io/@new_wisdom/JAVA-Google-Java-Style-Guide-번역](https://velog.io/@new_wisdom/JAVA-Google-Java-Style-Guide-번역)
     - 참고 : [https://velog.io/@injoon2019/IntelliJ에-Google-Java-Style-Guide-적용하기](https://velog.io/@injoon2019/IntelliJ에-Google-Java-Style-Guide-적용하기)
 
-### Frontend Coding Convention
+## ✨ Frontend Coding Convention
   - 기본적으로 Airbnb JavaScript Style Guide를 따르되 필요에 따라 조정한다.
     - Airbnb JavaScript Style Guide
       - 원문 : [https://github.com/airbnb/javascript](https://github.com/airbnb/javascript)
