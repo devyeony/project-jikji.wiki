@@ -1,28 +1,24 @@
 ## 프로젝트 직지의 Wiki  
 <img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/wiki/main/main_img.jpg" width="50%">
 
----
 ## ✨ **Intro**
-#### 프로젝트 직지(Project Jikji)
+### 프로젝트 직지(Project Jikji)
 - [프로젝트 구텐베르크(Project Gutenberg)](https://www.gutenberg.org/)는 1971년 미국인 마이클 하트가 시작한 프로젝트로, 인류의 가치 있는 서적을 전자화해 저장, 배포하는 것을 목적으로 합니다.
 - 프로젝트 구텐베르크는 대부분의 서적이 영문으로 되어 있어 한국어 독자로서는 접근성이 떨어지는 편입니다.
 - 프로젝트 구텐베르크가 집단 지성을 모아 가상 도서관을 구축했듯이 집단 지성을 모아 프로젝트 구텐베르크의 한국어 번역 플랫폼을 구축하면 어떨까 하는 생각에서 출발했습니다.
 - 인쇄술을 대중화시킨 요하네스 구텐베르크의 이름에서 따온 프로젝트 구텐베르크처럼, **프로젝트 직지**는 <u>구텐베르크 성서보다 78년 앞서 간행된 직지심체요절</u>에서 따왔습니다.
 
----
 ## ✨ **Team**
-#### 더 리더스( The Leaders / The Readers )
+### 더 리더스( The Leaders / The Readers )
 - 프로젝트 직지는 <u>책 읽는 사람들(The Readers)</u>을 위해 <u>적극적으로 나서는 사람들(The Leaders)</u>이 시작했습니다.
 - 따라서, 팀명 "더 리더스"는 "The Readers"와 "The Leaders"의 의미를 동시에 가집니다.
 
----
 ## ✨ **Member**
 |Backend, DB, Server|Frontend, UX/UI|
 |:---:|:---:|
 |<img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/wiki/main/devyeony_img.png" width="220px">|<img src="https://raw.githubusercontent.com/devyeony/project-jikji/main/.github/IMAGE/wiki/main/Minseo_img.jpg" width="200px">|
 |김연희([@devyeony](https://github.com/devyeony))|강민서([@Minseo-Gang](https://github.com/Minseo-Gang))|
 
----
 ## ✨ **Daily Scrum**
 매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유합니다.
 |월|화|수|목|금|토|일|
@@ -36,7 +32,6 @@
 |[9/13](https://github.com/devyeony/spring-react-project/wiki/5th-Sprint-:-Daily-Scrum#-day-43--2021년-9월-13일)|[9/14](https://github.com/devyeony/spring-react-project/wiki/5th-Sprint-:-Daily-Scrum#-day-44--2021년-9월-14일)|[9/15](https://github.com/devyeony/spring-react-project/wiki/5th-Sprint-:-Daily-Scrum#-day-45--2021년-9월-15일)|[9/16](https://github.com/devyeony/spring-react-project/wiki/5th-Sprint-:-Daily-Scrum#-day-46--2021년-9월-16일)|[9/17](https://github.com/devyeony/spring-react-project/wiki/5th-Sprint-:-Daily-Scrum#-day-47--2021년-9월-17일)|[9/18](https://github.com/devyeony/spring-react-project/wiki/5th-Sprint-:-Daily-Scrum#-day-48--2021년-9월-18일)|[9/19](https://github.com/devyeony/spring-react-project/wiki/5th-Sprint-:-Daily-Scrum#-day-49--2021년-9월-19일)|
 |[9/20](https://github.com/devyeony/spring-react-project/wiki/6th-Sprint-:-Daily-Scrum#-day-50--2021년-9월-20일)|[9/21](https://github.com/devyeony/spring-react-project/wiki/6th-Sprint-:-Daily-Scrum#-day-51--2021년-9월-21일)|[9/22](https://github.com/devyeony/spring-react-project/wiki/6th-Sprint-:-Daily-Scrum#-day-52--2021년-9월-22일)|[9/23](https://github.com/devyeony/spring-react-project/wiki/6th-Sprint-:-Daily-Scrum#-day-53--2021년-9월-23일)|[9/24](https://github.com/devyeony/spring-react-project/wiki/6th-Sprint-:-Daily-Scrum#-day-54--2021년-9월-24일)|[9/25](https://github.com/devyeony/spring-react-project/wiki/6th-Sprint-:-Daily-Scrum#-day-55--2021년-9월-25일)|[9/26](https://github.com/devyeony/spring-react-project/wiki/6th-Sprint-:-Daily-Scrum#-day-56--2021년-9월-26일)|
 
----
 ## ✨ **Sprint Retrospective**
 스프린트(기본 단위:1주, 첫번째 스프린트만 3주)가 끝날 때마다 4Ls Retrospective로 이번 주를 회고하고 및 다음 주를 계획합니다.
 
