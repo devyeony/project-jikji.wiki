@@ -104,13 +104,6 @@
   - 위키 Github Rules에서 Commit Message Style Guide, Pull Request 부분 작성
   - 위키 Coding Convetion 작성
 
-#### 📌 강민서
-
-- 어제 한 일
-  - [내용]
-- 오늘 할 일
-  - [내용]
-
 ## ✨ Day 14 : 2021년 8월 15일
 
 #### 📌 김연희
@@ -122,12 +115,4 @@
     - 위키 Github Rules에서 Commit Message Style Guide, Pull Request 부분 작성 완료
   - 위키 Coding Convetion 작성
 - 오늘 할 일
-  - AWS EC2 공부
-  - AWS 서버 구축
-
-#### 📌 강민서
-
-- 어제 한 일
-  - [내용]
-- 오늘 할 일
-  - [내용]
+  - 프로젝트 기본 구조 잡고 커밋
