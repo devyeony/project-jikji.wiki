@@ -1,3 +1,14 @@
-Tech Stack
-- 기술 스택 시각화
-- 기술에 대한 간략한 설명 / 다른 기술과의 비교 / 그 기술을 적용한 이유
+## ✨ Visualization
+[기술스택 시각화 이미지]
+
+## ✨ Backend Tech Stack
+#### OpenJdk 11
+-
+#### Spring Boot
+- 
+#### Gradle
+- 
+
+## ✨ Frontend Tech Stack
+#### React.js
+- SPA 프레임워크 / React / Vue / Angular
