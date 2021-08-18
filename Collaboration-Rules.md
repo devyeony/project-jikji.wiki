@@ -5,11 +5,11 @@
 
 ## ✨ Daily Scrum
 - 매일 아침마다 15분 이내로 어제 한 일과 오늘 할 일을 간략히 공유한다.
-- 매일 아침마다 Github Projects를 보고 오늘 내가 할 일을 계획한다.
+- 매일 아침마다 Projects를 보고 오늘 내가 할 일을 계획한다.
   - To do에 적힌 이슈들을 확인한다.
   - 그 중 오늘 내가 해결할 이슈들을 선택하고 In progress로 옮긴다.
-  - 이슈가 완료되면 Done으로 옮긴다.
-    - 이슈가 닫히거나 Pull Request 후 기존 프로젝트에 병합되면 자동으로 Done으로 이동된다.
+  - 이슈가 완료되면 Issues에서 해당 이슈를 close 처리한다.
+    - 이슈가 닫히면 Projects에서 해당 이슈는 자동으로 Done 처리된다.
 
 ## ✨ Sprint Retrospective
 - 매주 일요일 오후 8시에 Google Meet으로 원격 화상 회의를 하며 스프린트를 회고한다.
