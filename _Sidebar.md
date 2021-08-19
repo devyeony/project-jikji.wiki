@@ -57,9 +57,6 @@
 
 ### 🔧 Tech Sharing
 
-- Server
-  - AWS
-  - CI/CD
-- Develop
+- [TDD](https://github.com/devyeony/project-jikji/wiki/Test-Driven-Development)
 
 ---
