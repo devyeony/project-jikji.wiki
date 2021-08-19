@@ -57,6 +57,6 @@
 
 ### 🔧 Tech Sharing
 
-- [TDD](https://github.com/devyeony/project-jikji/wiki/Test-Driven-Development)
+- 
 
 ---
