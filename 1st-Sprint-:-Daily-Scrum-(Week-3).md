@@ -64,7 +64,7 @@
     - Collaboration Rules, Github Rules, Coding Convention 안내
     - 민서에게 브랜치 정책 안내 및 Git 협업 프로세스, Pull Request 교육
 - 오늘 할 일
-  - 「스프링 부트와 AWS로 혼자 구현하는 웹 서비스」 읽고 실습 
+  - DB 모델링
 
 #### 📌 강민서
 
@@ -81,9 +81,10 @@
 #### 📌 김연희
 
 - 어제 한 일
-  - [내용]
+  - DB 모델링 하다 말았음... 마저 해야 함
 - 오늘 할 일
-  - [내용]
+  - 오후 8시 Google Meet 첫번째 스프린트 회고 회의
+  - DB 모델링
 
 #### 📌 강민서
 
