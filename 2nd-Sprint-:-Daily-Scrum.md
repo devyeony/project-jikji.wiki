@@ -27,9 +27,21 @@
 
 - 오늘 할 일
   - 프로젝트 구텐베르크 페이지 크롤링하다가 이슈 발생
-    - 처음 주제를 정하고 크롤링을 해봤을 때는 책 본문을 크롤링했었고 이슈를 발견하지 못했음
-    - 책 메타데이터가 담긴 페이지를 크롤링했을 때 html 주석을 발견하게 됨
+    - 처음 주제를 정하고 Jsoup으로 크롤링을 해봤을 때는 책 본문을 크롤링했었고 이슈를 발견하지 못했음
+    - 책 메타데이터가 담긴 페이지를 크롤링했을 때 아래와 같은 html 주석을 발견하게 됨
+    ```
+    <!--
+    DON'T USE THIS PAGE FOR SCRAPING.
+    Seriously. You'll only get your IP blocked.
+    Read http://www.gutenberg.org/feeds/ to learn how to download Project
+    Gutenberg metadata much faster than by scraping.
+    -->
+    ```
 
+    - 프로젝트 구텐베르크에 접속해서 하나하나 클릭하며 정독해서 읽던 중 다음과 같은 안내를 발견함
+      - [https://www.gutenberg.org/ebooks/offline_catalogs.html](https://www.gutenberg.org/ebooks/offline_catalogs.html)
+      - 책 메타데이터가 담긴 페이지에 관련해서 크롤링을 막은 것으로 보이며 해당 메타데이터는 csv, xml/rdf 파일로 얻을 수 있음(xml/rdf 파일이 더 자세하게 나타남)
+    - 위의 파일을 다운 받아서 책 메타데이터 정보를 읽고 포함된 txt 파일을 다운받아서 책 내용을 가져와서 DB에 저장하는 방식으로 가야할 것 같음
 
 #### 📌 강민서
 
