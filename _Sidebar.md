@@ -26,7 +26,7 @@
 
 ### ⚽ Trouble Shooting
 
-- 
+- [프로젝트 구텐베르크에서 책 데이터 가져오기](https://github.com/devyeony/project-jikji/wiki/프로젝트-구텐베르크에서-책-데이터-가져오기)
 
 ---
 
