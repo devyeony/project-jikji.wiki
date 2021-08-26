@@ -75,7 +75,7 @@
     - txt 파일 한줄씩 읽으면서 25줄씩 끊어서 저장하기
     - txt 파일 작성하기 실습
   - 위키 Tech Stack 부분에서 백엔드 DB 부분 작성
-    - RDBMS와 NoSQL 중에서 RDBMS를 사용할 것이고 RDBMS 중에서도 MySQL을 사용하기로 결정
+    - [RDBMS와 NoSQL 중에서 RDBMS를 사용할 것이고 RDBMS 중에서도 MySQL을 사용하기로 결정](https://github.com/devyeony/project-jikji/wiki/Tech-Stack#mysql)
   - DB 모델링 80% 완료
     - 완벽하게 다 짜고 들어가려고 하지 말고 전반적으로 설계하고 직접 부딪혀보면서 필요시 수정해가는 방향으로 가야겠다
     - 조회/찜/리뷰/책갈피 부분 어떻게 설계할지 생각해보고 완성하기  
