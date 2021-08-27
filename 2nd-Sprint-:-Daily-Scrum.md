@@ -101,6 +101,9 @@
     - NULL을 최대한 허용하지 않는 것이 좋다는 것을 알게 됨
       - 해당 필드가 NULL인지를 구분하려면 이를 위한 공간이 따로 필요한데 저장 공간을 효율적으로 사용하려면 최대한 NOT NULL로 해야 함
       - 참고 : [https://yongji.tistory.com/23](https://yongji.tistory.com/23)
+  - API 틀만 잡음
+    - /user, /book, /book/translation, /book/review, /book/like, /book/read, /book/mark 정도로 큰 틀만 잡음
+    - 하나하나 다 설계하려니까 다소 복잡하고 그 상황에 부딪혀야 더 효율적으로 짤 수 있을 것 같아서 큰 틀만 잡아놓고 계속해서 수정해가는 방향으로 가야겠음. 계속 계획만 세우다 보면 시작이 한도 끝도 없이 늦어지니까 주의하기!
 - 오늘 할 일
   - [내용]
 
