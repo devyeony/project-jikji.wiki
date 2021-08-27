@@ -97,7 +97,7 @@
 #### 📌 김연희
 
 - 어제 한 일
-  - DB 모델링 완료
+  - [DB 모델링 완료](https://www.erdcloud.com/d/X2r5zNNFvyszZskAs)
     - NULL을 최대한 허용하지 않는 것이 좋다는 것을 알게 됨
       - 해당 필드가 NULL인지를 구분하려면 이를 위한 공간이 따로 필요한데 저장 공간을 효율적으로 사용하려면 최대한 NOT NULL로 해야 함
       - 참고 : [https://yongji.tistory.com/23](https://yongji.tistory.com/23)
