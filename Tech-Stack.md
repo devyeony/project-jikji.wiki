@@ -5,7 +5,7 @@
 #### OpenJdk 11
 -
 #### Gradle
-- Gradle은 빌드를 xml로 정의하는 Maven과 달리 Groovy 언어로 정의하여 문서의 양이 줄어들게 되고 빌드 속도도 Maven보다 Gradle이 더 빠르다. 자바 빌드도구로 Gradle보다 Maven에 더 익숙하지만 점점 Gradle도 많이 사용하는 추세이므로 배우면서 적용해보려고 한다.
+- Gradle은 빌드를 xml로 정의하는 Maven과 달리 Groovy 언어로 정의하여 문서의 양이 줄어들게 되고 [빌드 속도도 Maven보다 Gradle이 더 빠르다.](https://www.holaxprogramming.com/2017/07/04/devops-gradle-is-faster-than-maven/) 자바 빌드도구로 Gradle보다 Maven에 더 익숙하지만 점점 Gradle도 많이 사용하는 추세이므로 배우면서 적용해보려고 한다.
 #### Spring Boot
 - 스프링 프레임워크는 객체 지향 프로그래밍 언어인 자바의 특성을 잘 살려주는 프레임워크이다. 스프링부트는 기본적으로 tomcat이 내장되어 있고 라이브러리 관리와 설정을 자동으로 할 수 있어서 보다 더 빠른 개발을 가능하게 한다. 
 #### Spring Rest Docs
