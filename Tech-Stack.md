@@ -5,8 +5,10 @@
 #### OpenJdk 11
 - Java 애플리케이션 구축을 위해서 JDK(Java Development Kit)가 필수적인데 JDK에는 Oracle JDK와 OpenJDK가 있다. 
 - 오라클의 라이선스 체계가 변경되면서 2019년 1월 이후로는 Oracle JDK를 무료로 사용할 수 없고, OpenJDK만 무료로 사용 가능하다.
-  - [참고 : LINE의 OpenJDK 적용기: 호환성 확인부터 주의 사항까지](https://engineering.linecorp.com/ko/blog/line-open-jdk/)
-  - [OpenJDK 적용하고 벌써 1년, 뭐가 달라졌을까? | 라인개발실록](https://youtu.be/BzJifsLXcNA)
+  - 참고 
+    - [LINE의 OpenJDK 적용기: 호환성 확인부터 주의 사항까지](https://engineering.linecorp.com/ko/blog/line-open-jdk/)
+    - [OpenJDK 적용하고 벌써 1년, 뭐가 달라졌을까? | 라인개발실록](https://youtu.be/BzJifsLXcNA)
+    - [Java 11의 특징](https://parkcheolu.tistory.com/174)
 
 #### Gradle
 - Gradle은 빌드를 xml로 정의하는 Maven과 달리 Groovy 언어로 정의하여 문서의 양이 줄어들게 되고 [빌드 속도도 Maven보다 Gradle이 더 빠르다.](https://www.holaxprogramming.com/2017/07/04/devops-gradle-is-faster-than-maven/) 자바 빌드도구로 Gradle보다 Maven에 더 익숙하지만 점점 Gradle도 많이 사용하는 추세이므로 배우면서 적용해보려고 한다.
