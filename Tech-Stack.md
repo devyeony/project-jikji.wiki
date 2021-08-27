@@ -18,7 +18,10 @@
 - 오픈소스 RDBMS 중에서도 PostgreSQL보다 MySQL이 UPDATE문 성능이 더 좋은 점을 고려하여 MySQL을 선택했다.
   - PostgreSQL은 UPDATE를 할 때 과거 행을 삭제하고 INSERT처럼 변경된 데이터를 가진 새로운 행을 추가하는 형태라서 UPDATE가 느리다.
 #### Spring Data JPA
-- 
+- SQL Mapper는 자바 코드로부터 SQL을 xml로 분리해준다. SQL문을 그대로 사용하여 복잡한 쿼리를 작성할 때는 편리하지만, RDBMS에 종속적이며 자바 클래스와 DB 테이블이 강하게 연결되어 있어서 유지보수성이 떨어진다. 대표적인 SQL Mapper로 MyBatis가 있다.
+- ORM은 SQL문을 작성하지 않고 RDBMS를 조작하게 해준다. 복잡한 SQL문을 처리할 때는 상대적으로 어려움이 있지만, 객체 지향적인 특성을 보다 더 살려서 SQL에 의존적인 개발을 극복하게 해주고 RDBMS로부터 독립적이며 유지보수시 보다 용이하다.
+- 간단한 CRUD에는 SQL Mapper보다 ORM이 유리하며 우리 프로젝트에서 ORM으로 다루기 번거로운 복잡한 쿼리문은 적을 것으로 생각되므로 ORM을 사용하고자 한다.
+  - 따라서 자바 진영의 ORM 기술 표준인 JPA를 사용할 것이며, 스프링에서 제공하는 모듈 중 하나인 Spring Data JPA를 사용할 것이다.
 #### AWS 
 - 대표적인 클라우드 서비스 제공사로 AWS, Microsoft Azure, GCP가 있는데, 업계에서는 AWS가 가장 점유율이 높다. 
 - AWS는 신규 고객에게 1년 동안 무료로 프리티어를 제공하고 현재 재직 중인 회사에서도 AWS를 사용하고 있으며 스스로 AWS 서버를 구축하고 실습해보고 싶어서 선택했다.
