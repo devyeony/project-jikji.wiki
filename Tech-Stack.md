@@ -14,7 +14,9 @@
 - 오픈소스 RDBMS 중에서도 PostgreSQL보다 MySQL이 UPDATE문 성능이 더 좋은 점을 고려하여 MySQL을 선택했다.
   - PostgreSQL은 UPDATE를 할 때 과거 행을 삭제하고 INSERT처럼 변경된 데이터를 가진 새로운 행을 추가하는 형태라서 UPDATE가 느리다.
 #### Spring Rest Docs
-- 
+- Swagger는 간편하게 적용할 수 있고 API를 테스트할 수 있지만, 서비스 코드에 Swagger 관련 어노테이션을 추가해줘야 하고 문서만으로 연동 시스템을 만들기 어렵다.
+- 이에 반해 Spring Rest Docs는 처음에는 적용하기 어렵고 테스트 코드를 반드시 작성해야 하지만, 서비스 코드에 영향을 주지 않고 API를 자동으로 문서화할 수 있다.
+- TDD를 공부하며 테스트 코드를 작성할 계획이며 자동화를 지향하므로 Spring Rest Docs를 사용하기로 결정했다.
 
 ## ✨ Frontend Tech Stack
 #### React.js
