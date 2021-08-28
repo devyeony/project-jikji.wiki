@@ -131,6 +131,7 @@
       - 그리고 나서 npm start 해보니까 http://localhost:3000/ 로 리액트 클라이언트 실행되는 거 확인
       - 내가 백엔드 담당이지만 원활한 협업을 위해 리액트도 어느 정도 알긴 알아야 할 것 같아서 나중에 [리액트 튜토리얼](https://reactjs-kr.firebaseapp.com/tutorial/tutorial.html) 보면서 실습해봐야겠다.
   - 「스프링부트와 AWS로 혼자 구현하는 웹 서비스」 6~8장 읽고 실습
+    - 2021년 8월 28일 AWS 가입 - 1년간 프리티어 무료 이용 가능. 1년 넘기 전에 자나깨나 [과금 방지](https://brunch.co.kr/@topasvga/342)...(두근두근)
 - 오늘 할 일
   - 오후 8시 Google Meet DB 모델링 리뷰 및 스프린트 회고 회의
 
