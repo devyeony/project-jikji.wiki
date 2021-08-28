@@ -57,6 +57,6 @@
 
 ### 🔧 Tech Sharing
 
-- 
+- [AWS 서버 구축](https://github.com/devyeony/project-jikji/wiki/AWS-서버-구축)
 
 ---
