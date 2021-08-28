@@ -124,7 +124,7 @@
 - 어제 한 일
   - AWS 서버에 프로젝트 배포 전 로컬에서 잘 실행되는지 확인
     - Sprint Boot 서버 실행되는지 확인
-      - http://localhost:8080/ 로 실행 잘 됨
+      - http://localhost:7000/ 으로 실행 잘 됨(포트 변경 : 8080->7000)
     - React 클라이언트 실행되는지 확인
       - Vue 쓴다고 설치했던 이후로 컴퓨터 포맷해서 없던 Node.js를 오랜만에 설치했는데 기억이 가물가물해서 폭풍 구글링
       - node_modules는 gitignore되므로 git clone 후 리액트 프로젝트 경로로 cd해서 npm install로 깔아줘야 한다.
