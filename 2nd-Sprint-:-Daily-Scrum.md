@@ -122,7 +122,12 @@
 #### 📌 김연희
 
 - 어제 한 일
-  - [내용]
+  - AWS 서버에 프로젝트 배포 전 로컬에서 잘 실행되는지 확인
+    - React 클라이언트 실행되는지 확인
+      - Vue 쓴다고 설치했던 이후로 컴퓨터 포맷해서 없던 Node.js를 오랜만에 설치했는데 기억이 가물가물해서 폭풍 구글링
+      - node_modules는 gitignore되므로 git clone 후 리액트 프로젝트 경로로 cd해서 npm install로 깔아줘야 한다.
+      - 그리고 나서 npm start 해보니까 http://localhost:3000/ 로 리액트 클라이언트 실행되는 거 확인
+      - 내가 백엔드 담당이지만 원활한 협업을 위해 리액트도 어느 정도 알긴 알아야 할 것 같아서 나중에 [리액트 튜토리얼](https://reactjs-kr.firebaseapp.com/tutorial/tutorial.html) 보면서 실습해봐야겠다.
 - 오늘 할 일
   - 오후 8시 Google Meet DB 모델링 리뷰 및 스프린트 회고 회의
 
