@@ -1,0 +1,2 @@
+- 블로그에 작성한 프로젝트 직지와 관련된 AWS 서버 구축 과정 포스팅 모음
+  - [AWS 시작하기 / AWS EC2 인스턴스 생성하기](https://hayden-archive.tistory.com/459)
