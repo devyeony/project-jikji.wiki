@@ -37,5 +37,9 @@
   - 우리 프로젝트는 규모가 작은 프로젝트에 해당되므로 Jenkins에 비해 플러그인 종류는 적지만 직접 서버를 운영할 필요가 없는 Travis CI를 사용해보려고 한다.
 
 ## ✨ Frontend Tech Stack
-#### React.js
+#### Node.js [버전]
+- 
+#### npm [버전]
+- 
+#### React.js [버전]
 - SPA 프레임워크 / React / Vue / Angular
