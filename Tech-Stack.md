@@ -11,7 +11,7 @@
     - [Java 11의 특징](https://parkcheolu.tistory.com/174)
 #### Gradle
 - Gradle은 빌드를 xml로 정의하는 Maven과 달리 Groovy 언어로 정의하여 문서의 양이 줄어들게 되고 [빌드 속도도 Maven보다 Gradle이 더 빠르다.](https://www.holaxprogramming.com/2017/07/04/devops-gradle-is-faster-than-maven/) 자바 빌드도구로 Gradle보다 Maven에 더 익숙하지만 점점 Gradle도 많이 사용하는 추세이므로 배우면서 적용해보려고 한다.
-#### Spring Boot
+#### Spring Boot 2.5.3
 - 스프링 프레임워크는 객체 지향 프로그래밍 언어인 자바의 특성을 잘 살려주는 프레임워크이다. 스프링부트는 기본적으로 tomcat이 내장되어 있고 스프링과 외부 라이브러리를 자동적으로 구성해주므로 보다 빠른 개발을 가능하게 한다. 
 #### Spring Rest Docs
 - Swagger는 간편하게 적용할 수 있고 API를 테스트할 수 있지만, 서비스 코드에 Swagger 관련 어노테이션을 추가해줘야 하고 문서만으로 연동 시스템을 만들기 어렵다.
