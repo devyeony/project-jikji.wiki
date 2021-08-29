@@ -43,3 +43,13 @@
 - 
 #### React.js [버전]
 - SPA 프레임워크 / React / Vue / Angular
+#### Redux
+-
+#### Next.js
+- 
+#### Webpack
+-
+#### Babel
+-
+#### EsLint
+- 
