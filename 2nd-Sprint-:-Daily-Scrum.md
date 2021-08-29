@@ -133,6 +133,7 @@
   - 「스프링부트와 AWS로 혼자 구현하는 웹 서비스」 6장 읽고 실습
     - AWS EC2 인스턴스 생성 : [블로그에 글 작성](https://hayden-archive.tistory.com/459)하고 [위키](https://github.com/devyeony/project-jikji/wiki/AWS-서버-구축)와 연결
 - 오늘 할 일
+  - 「스프링부트와 AWS로 혼자 구현하는 웹 서비스」 6~8장 읽고 실습
   - 오후 8시 Google Meet DB 모델링 리뷰 및 스프린트 회고 회의
 
 #### 📌 강민서
