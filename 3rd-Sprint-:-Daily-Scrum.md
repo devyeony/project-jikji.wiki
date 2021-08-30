@@ -33,6 +33,13 @@
     - AWS RDS 설정 완료. 테이블, 데이터 테스트 해보고 민서에게 원격 DB 접속 정보 공유
     - 스프링부트, 리액트 배포 성공
       - 엔진엑스로 리액트 배포하려는데 자꾸 500 에러 나서 미춰버리는 줄 알았다^^... 알고 보니 build 디렉터리에 실행 권한이 없어서 그랬던 것ㅜㅜ
+      - 참고
+        - [AWS EC2에서 Nginx로 React 앱 직접 배포하기](https://medium.com/@bdv111/aws-ec2에서-nginx로-react-앱-직접-배포하기-c1e09639171e)
+    - freenom에서 1년치 무료 도메인 받고 AWS Route 53에서 연결
+      - [http://project-jikji.ml/](http://project-jikji.ml/)
+      - 참고
+        - [[매뉴얼][초보자를 위한 AWS 웹구축] 8. 무료 도메인으로 Route 53 등록 및 ELB 연결](https://tech.cloud.nongshim.co.kr/2018/10/18/초보자를-위한-aws-웹구축-8-무료-도메인으로-route-53-등록-및-elb/)
+        - [도메인과 서버(EC2) 연결하기](https://artiiicy.tistory.com/18)
     - AWS 로그인할 때 자동입력방지 문자 입력, 2단계 OTP 인증 귀찮... 그래도 보안을 위해서니 어쩔 수 없음ㅠ.ㅠ
 - 오늘 할 일
   - [내용]
