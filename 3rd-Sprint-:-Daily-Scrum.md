@@ -41,7 +41,8 @@
         - [[매뉴얼][초보자를 위한 AWS 웹구축] 8. 무료 도메인으로 Route 53 등록 및 ELB 연결](https://tech.cloud.nongshim.co.kr/2018/10/18/초보자를-위한-aws-웹구축-8-무료-도메인으로-route-53-등록-및-elb/)
         - [도메인과 서버(EC2) 연결하기](https://artiiicy.tistory.com/18)
 - 오늘 할 일
-  - [내용]
+  - 「스프링부트와 AWS로 혼자 구현하는 웹 서비스」 9장 읽고 실습
+  - Travis CI로 배포 자동화하기
 
 #### 📌 강민서
 
