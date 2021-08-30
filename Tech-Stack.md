@@ -28,10 +28,10 @@
 - ORM은 SQL문을 작성하지 않고 RDBMS를 조작하게 해준다. 복잡한 SQL문을 처리할 때는 상대적으로 어려움이 있지만, 객체 지향적인 특성을 보다 더 살려서 SQL에 의존적인 개발을 극복하게 해주고 RDBMS로부터 독립적이며 유지보수시 보다 용이하다.
 - 간단한 CRUD에는 SQL Mapper보다 ORM이 유리하며 우리 프로젝트에서 대부분의 쿼리문은 ORM으로 다룰 수 있을 것으로 생각되므로 ORM을 사용하고자 한다.
   - 따라서 자바 진영의 ORM 기술 표준인 JPA를 사용할 것이며, 스프링에서 제공하는 모듈 중 하나인 Spring Data JPA를 사용할 것이다.
-#### AWS 
+#### AWS (Dev Server)
 - 대표적인 클라우드 서비스 제공사로 AWS, Microsoft Azure, GCP가 있는데, 업계에서는 AWS가 가장 점유율이 높다. 
 - AWS는 신규 고객에게 1년 동안 무료로 프리티어를 제공하고 현재 재직 중인 회사에서도 AWS를 사용하고 있으며 스스로 AWS 서버를 구축하고 실습해보고 싶어서 선택했다.
-#### Heroku
+#### Heroku (Prod Server)
 - 
 #### Travis CI
 - 오픈소스 CI/CD 솔루션으로 Jenkins와 Travis CI 중에서 고민하다가 Travis CI를 사용하기로 했다.
