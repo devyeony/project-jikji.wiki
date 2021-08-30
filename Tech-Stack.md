@@ -35,6 +35,8 @@
 - 오픈소스 CI/CD 솔루션으로 Jenkins와 Travis CI 중에서 고민하다가 Travis CI를 사용하기로 했다.
   - Jenkins는 플러그인의 종류가 다양하고 모든 부분을 직접 관리할 수 있지만 서버 운영 비용이 따로 발생한다. 
   - 우리 프로젝트는 규모가 작은 프로젝트에 해당되므로 Jenkins에 비해 플러그인 종류는 적지만 직접 서버를 운영할 필요가 없는 Travis CI를 사용해보려고 한다.
+#### Nginx
+- React 배포
 
 ## ✨ Frontend Tech Stack
 #### Node.js [버전]
