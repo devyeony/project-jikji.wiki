@@ -55,6 +55,7 @@
     - 코딩애플 리액트 관련(hook, state, jsx작성법 등) 유튜브 영상 시청함
       - https://www.youtube.com/watch?v=FqnAFX9lQPQ&t=9s
     - 노마드 코더 리액트 hook 관련 유튜브 영상 시청
+      - https://www.youtube.com/watch?v=yS-BU6eYUDE
 - 오늘 할 일
   - 어제 라우터 기능 구현하다가 에러난 부분 바로잡고 네비게이션 완성하기
     - 안되면 topbar랑 네비게이션 합체시켜야 될지도... 되도록 초기 URI대로 가도록 
