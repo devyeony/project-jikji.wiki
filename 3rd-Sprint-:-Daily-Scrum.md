@@ -73,9 +73,12 @@
 #### 📌 강민서
 
 - 어제 한 일
-  - [내용]
+  - topbar와 navbar같은 화면에 구현까진 성공함, 부트스트랩 사용
+    - navbar css부분 꼬여서 이상하게 나와서 간단한 부트스트랩 사용하기로 함
+  - 퀘스트 했는데 오류남. 네트워크 오류라고 뜸
+    - ~ has been blocked by CORS policy: No 'Access-Control-Allow-Origin'~
 - 오늘 할 일
-  - [내용]
+  - 새로운 부트스트랩으로 다시 navbar정리하기
 
 ## ✨ Day 32 : 2021년 9월 2일
 
