@@ -57,7 +57,6 @@
 
 ### 🔧 Tech Sharing
 
-- [AWS 서버 구축](https://github.com/devyeony/project-jikji/wiki/AWS-서버-구축)
-- [Heroku로 스프링부트 배포하기](https://hayden-archive.tistory.com/465)
+- [Dev Server & Prod Server 구축](https://github.com/devyeony/project-jikji/wiki/Dev-Server-&-Prod-Server-%EA%B5%AC%EC%B6%95)
 
 ---
