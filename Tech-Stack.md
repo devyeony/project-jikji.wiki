@@ -31,9 +31,13 @@
 #### AWS (Dev Server)
 - 대표적인 클라우드 서비스 제공사로 AWS, Microsoft Azure, GCP가 있는데, 업계에서는 AWS가 가장 점유율이 높다. 
 - AWS는 신규 고객에게 1년 동안 무료로 프리티어를 제공하고 현재 재직 중인 회사에서도 AWS를 사용하고 있으며 스스로 AWS 서버를 구축하고 실습해보고 싶어서 선택했다.
-#### Heroku (Prod Server)
-- AWS 프리티어는 1년까지만 무료지만, Heroku는 한 계정당 5개의 앱을 무료로 호스팅할 수 있다. 따라서 호스팅을 오래 두고 가져가는 것을 감안하여 AWS는 개발 서버로 사용하고 Heroku는 실제 운영 서버로 사용하려고 한다.
-- AWS EC2는 IaaS이지만 Heroku는 PaaS라서 배포가 더 간편하다. 
+#### Heroku / Netlify (Prod Server)
+- Heroku
+  - AWS 프리티어는 1년까지만 무료지만, Heroku는 한 계정당 5개의 앱을 무료로 호스팅할 수 있다. 따라서 호스팅을 오래 두고 가져가는 것을 감안하여 AWS는 개발 서버로 사용하고 Heroku는 실제 운영 서버로 사용하려고 한다.
+  - AWS EC2는 IaaS이지만 Heroku는 PaaS라서 배포가 더 간편하다. 
+- Netlify
+  - Heroku와 마찬가지로 배포 자동화 기능을 갖춘 호스팅 서비스
+  - Heroku가 주로 서버측 애플리케이션을 호스팅한다면, Netlify는 프론트엔드 코드를 호스팅한다.
 #### Travis CI
 - 오픈소스 CI/CD 솔루션으로 Jenkins와 Travis CI 중에서 고민하다가 Travis CI를 사용하기로 했다.
   - Jenkins는 플러그인의 종류가 다양하고 모든 부분을 직접 관리할 수 있지만 서버 운영 비용이 따로 발생한다. 
