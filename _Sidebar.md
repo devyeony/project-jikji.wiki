@@ -57,6 +57,6 @@
 
 ### 🔧 Tech Sharing
 
-- [Dev Server & Prod Server 구축](https://github.com/devyeony/project-jikji/wiki/Dev-Server-&-Prod-Server-%EA%B5%AC%EC%B6%95)
+- [Dev Server & Prod Server 구축](https://github.com/devyeony/project-jikji/wiki/Dev-Server-&-Prod-Server-구축)
 
 ---
