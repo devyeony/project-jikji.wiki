@@ -36,7 +36,7 @@
       - 참고
         - [AWS EC2에서 Nginx로 React 앱 직접 배포하기](https://medium.com/@bdv111/aws-ec2에서-nginx로-react-앱-직접-배포하기-c1e09639171e)
     - freenom에서 1년치 무료 도메인 받고 AWS Route 53에서 연결
-      - [http://project-jikji.ml/](http://project-jikji.ml/)
+      - <del>[http://project-jikji.ml/](http://project-jikji.ml/)</del> (AWS Route 53 유료임..)
       - 참고
         - [[매뉴얼][초보자를 위한 AWS 웹구축] 8. 무료 도메인으로 Route 53 등록 및 ELB 연결](https://tech.cloud.nongshim.co.kr/2018/10/18/초보자를-위한-aws-웹구축-8-무료-도메인으로-route-53-등록-및-elb/)
         - [도메인과 서버(EC2) 연결하기](https://artiiicy.tistory.com/18)
@@ -139,6 +139,8 @@
 - 어제 한 일
   - Travis CI와 AWS S3, CodeDeploy 연동 성공. zip 파일로 배포까지는 완료
   - deploy.sh에서 리액트 실행까지는 잘 되는데, 스프링부트 실행에서는 될 때도 있고 안 될 때도 있고 함...
+    - 원인을 찾았다. 아래 글을 참고해서 해결함
+      - 참고 : [gradle 빌드시 plain 아카이브(plain.jar) 빌드 안되게 하기](https://velog.io/@kys6879/gradle-빌드시-plain-아카이브plain.jar-빌드-안되게-하기)
   - AWS에서 API 서버에서 CORS 허용된 것 실습으로 확인
 - 오늘 할 일
   - 배포 자동화 무조건 끝낸다...
@@ -167,6 +169,8 @@
     - 스프링부트는 prod 서버(Heroku)에 깃허브를 통하지 않고(보안상 gitignore 되는 파일들 때문) 일주일에 한번 수동 배포할 예정
   - CORS 허용 해결
     - 최종적으로 배포 완료한 후에는 local, dev, prod 단계별로 맞게 들어온 요청만 CORS 허용하도록 수정 예정
+  - 방통대 선형대수 강의 들음
+    - 1강 길이가 36분밖에 안 되길래 좋아했는데 클릭해보니까 오리엔테이션이 1시간 21분 7초, 도입 강의가 13분 19초, 본 강의가 36분 15초였다.. 1강 밖에 안 되는데 도합 2시간 10분 41초라는 어마어마한 수치에 기절함...ㅇ<-<
 - 오늘 할 일
   - [내용]
 
