@@ -49,7 +49,7 @@
   - 전송량 월 100GB, 스토리지 100GB, 빌드 시간 월 300분과 같은 제한이 있음
   - Heroku가 주로 서버측 애플리케이션을 호스팅한다면, Netlify는 프론트엔드 쪽 정적 웹사이트를 호스팅한다.
   - 몇 시간 동안 요청이 없으면 수면 상태로 전환되어 초기 접속이 느려지는 Heroku와 달리 바로 접속이 잘 된다.
-  - 참고 : [서버리스 배포 플랫폼](https://taeny.dev/javascript/nextjs-with-deployment-platform/#3-netlify-vs-vercel)
+  - 참고 : [서버리스 배포 플랫폼(Netlify, Vercel, Github page)](https://taeny.dev/javascript/nextjs-with-deployment-platform)
 
 ## ✨ Frontend Tech Stack
 #### React.js 17.0.2
