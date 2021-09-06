@@ -9,8 +9,11 @@
     - 프로젝트에 MIT 라이센스를 적용하기로 함
       - footer에 Copyright (c) 2021 Yeonhee Kim & Minseo Gang 추가
     - 사용하는 기술 스택 정리와 관련된 논의
+  - 스프링부트 gradle로 멀티모듈 프로젝트 세팅
 - 오늘 할 일
-  - 프로젝트 구텐베르크에서 데이터 가져오는 코드 작성
+  - ResponseBody에서 한글 깨짐 처리
+  - ERD에 맞게 DB 테이블 생성하기
+  - 방통대 인공지능 강의 1강 듣기
 
 #### 📌 강민서
 
@@ -31,7 +34,8 @@
 #### 📌 김연희
 
 - 어제 한 일
-  - [내용]
+  - ResponseBody에서 인코딩 UTF-8로 설정
+    - 참고 : [https://eknote.tistory.com/2186](https://eknote.tistory.com/2186)
 - 오늘 할 일
   - [내용]
 
