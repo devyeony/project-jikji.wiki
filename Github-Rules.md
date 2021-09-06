@@ -99,4 +99,4 @@ feat #10 - 회원정보 불러오기 기능 추가
   - `Request changes` : merge를 거절하며 변경 요청
 - 코드 리뷰가 완료되면 PR 작성자는 develop에 feature를 merge한다.
 - 해당 feature가 더 이상 필요하지 않게 되면 해당 feature 브랜치를 삭제한다. 관련 이슈가 완전히 종료되면 이슈 또한 close한다.
-- feature에서 develop로는 매일 merge하며, develop에서 main으로는 매주 일요일에 merge하고 자동 배포한다.
+- feature에서 develop로는 매일 PR 승인 후 merge하며 develop로 푸시되면 CI/CD가 이루어진다. develop에서 main으로는 매주 일요일에 merge하고 배포한다.
