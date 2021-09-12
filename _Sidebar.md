@@ -34,6 +34,8 @@
 
 - [August, 2021](https://github.com/devyeony/project-jikji/wiki/Daily-Scrum-:-August,-2021)
 - [September, 2021](https://github.com/devyeony/project-jikji/wiki/Daily-Scrum-:-September,-2021)
+- [October, 2021](https://github.com/devyeony/project-jikji/wiki/Daily-Scrum-:-October,-2021)
+- [November, 2021](https://github.com/devyeony/project-jikji/wiki/Daily-Scrum-:-November,-2021)
 
 ---
 
