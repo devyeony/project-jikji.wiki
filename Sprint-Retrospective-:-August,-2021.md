@@ -1,4 +1,4 @@
-### 1st Sprint
+## 1st Sprint
 - [2021년 8월 2일-2021년 8월 22일](https://trello.com/b/3NriI4G8)  
 
 ## 2nd Sprint
