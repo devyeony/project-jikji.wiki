@@ -8,4 +8,4 @@
 - [2021년 10월 18일-2021년 10월 24일](https://trello.com/b/ZDm8swHK)
 
 ## 11th Sprint
-- [2021년 10월 25일-2021년 10월 31일]
+- [2021년 10월 25일-2021년 10월 31일](https://trello.com/b/ZvYgaXkD)
