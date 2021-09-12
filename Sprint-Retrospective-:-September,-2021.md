@@ -8,4 +8,4 @@
 - [2021년 9월 20일-2021년 9월 26일](https://trello.com/b/47N8qHpb)
 
 ## 7th Sprint
-- [2021년 9월 27일-2021년 10월 3일]
+- [2021년 9월 27일-2021년 10월 3일](https://trello.com/b/ktxhQtpb)
