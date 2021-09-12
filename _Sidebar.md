@@ -40,13 +40,10 @@
 ---
 
 ### 📝 Sprint Retrospective
-
-- [1st Sprint](https://trello.com/b/3NriI4G8)
-- [2nd Sprint](https://trello.com/b/H4SrYd7Z)
-- [3rd Sprint](https://trello.com/b/818MtZit)
-- [4th Sprint](https://trello.com/b/fkm85m4B)
-- [5th Sprint](https://trello.com/b/iq3g8Znw)
-- [6th Sprint](https://trello.com/b/47N8qHpb)
+- [Sprint Retrospective : August, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-August,-2021)
+- [Sprint Retrospective : September, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-September,-2021)
+- [Sprint Retrospective : October, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-October,-2021)
+- [Sprint Retrospective : November, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-November,-2021)
 
 ---
 
