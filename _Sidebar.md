@@ -40,10 +40,10 @@
 ---
 
 ### 📝 Sprint Retrospective
-- [Sprint Retrospective : August, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-August,-2021)
-- [Sprint Retrospective : September, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-September,-2021)
-- [Sprint Retrospective : October, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-October,-2021)
-- [Sprint Retrospective : November, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-November,-2021)
+- [August, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-August,-2021)
+- [September, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-September,-2021)
+- [October, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-October,-2021)
+- [November, 2021](https://github.com/devyeony/project-jikji/wiki/Sprint-Retrospective-:-November,-2021)
 
 ---
 
