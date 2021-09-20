@@ -9,6 +9,7 @@
     - 뷰는 해봤어도 리액트는 처음인데 완전 삽질의 연속... 뷰와 비슷한 부분도 많아서 비교적 적응은 빠르게 한 것 같지만 깊게 들어갈수록 알아야 할 것들이 많고 어렵다. 프로젝트 끝나고 노드+리액트 개인 프로젝트를 해봐야겠다 
   - 중요 정보들을 gitignore하면서 생긴 이슈들이 있었고, 해당 이슈들을 해결함
     - [https://wellbell.tistory.com/224](https://wellbell.tistory.com/224)
+    - [https://docs.travis-ci.com/user/encrypting-files/](https://docs.travis-ci.com/user/encrypting-files/)
 - 프로젝트 외
   - 회사
     - 기능을 추가한 백오피스를 AWS 서버에 무중단 배포함
