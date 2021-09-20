@@ -3,6 +3,11 @@
 ### 📌 김연희
 - 프로젝트 관련
   - 위키 데일리 스크럼 & 트렐로 스프린트 회고 새로 생성 및 정리
+  - react-google-login 라이브러리 사용해서 구글 OAuth 구현 완료
+    - [https://github.com/codingspecialist/Springboot-JWT-React-OAuth2.0-Eazy](https://github.com/codingspecialist/Springboot-JWT-React-OAuth2.0-Eazy)를 참고해서 Client Credentails Grant Type 방식으로 OAuth2 구현
+    - 구글 로그인은 리액트에서 하고, 스프링부트에서는 JWT 토큰을 만들어서 토큰과 회원정보를 리턴함
+  - 중요 정보를 gitignore하면서 생긴 문제들
+    - [https://wellbell.tistory.com/224](https://wellbell.tistory.com/224)
 - 프로젝트 외
   - 회사
     - 기능을 추가한 백오피스를 AWS 서버에 무중단 배포함
