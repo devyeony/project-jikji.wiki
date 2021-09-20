@@ -9,6 +9,7 @@
     - [https://github.com/codingspecialist/Springboot-JWT-React-OAuth2.0-Eazy](https://github.com/codingspecialist/Springboot-JWT-React-OAuth2.0-Eazy)를 참고해서 Client Credentails Grant Type 방식으로 OAuth2 구현
     - 구글 로그인은 리액트에서 하고, 스프링부트에서는 JWT 토큰을 만들어서 토큰과 회원정보를 리턴함
     - 뷰는 해봤어도 리액트는 처음인데 완전 삽질의 연속... 뷰와 비슷한 부분도 많아서 비교적 적응은 빠르게 한 것 같지만 깊게 들어갈수록 알아야 할 것들이 많고 어렵다. 프로젝트 끝나고 노드+리액트 개인 프로젝트를 해봐야겠다 
+    - OAuth 때문에 한동안 리액트를 계속 만지면서 다시 한번 느꼈음.. 난 프론트엔드보다 백엔드가 더 맞음...^^!!
   - 중요 정보들을 gitignore하면서 생긴 이슈들이 있었고, 해당 이슈들을 해결함
     - [https://wellbell.tistory.com/224](https://wellbell.tistory.com/224)
     - [https://docs.travis-ci.com/user/encrypting-files/](https://docs.travis-ci.com/user/encrypting-files/)
