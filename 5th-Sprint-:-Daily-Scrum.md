@@ -3,6 +3,8 @@
 ### 📌 김연희
 - 프로젝트 관련
   - 위키 데일리 스크럼 & 트렐로 스프린트 회고 새로 생성 및 정리
+  - JPA 깊게 들어가면 들어갈수록, 사용하려는 쿼리문이 복잡해질수록 어렵다.. 
+    - 제대로 배워서 써야할 것 같고... 지금 프로젝트 끝나고 개인적으로 따로 JPA를 공부하면서 API를 만들어봐야겠다.
   - react-google-login 라이브러리 사용해서 구글 OAuth 구현 완료
     - [https://github.com/codingspecialist/Springboot-JWT-React-OAuth2.0-Eazy](https://github.com/codingspecialist/Springboot-JWT-React-OAuth2.0-Eazy)를 참고해서 Client Credentails Grant Type 방식으로 OAuth2 구현
     - 구글 로그인은 리액트에서 하고, 스프링부트에서는 JWT 토큰을 만들어서 토큰과 회원정보를 리턴함
