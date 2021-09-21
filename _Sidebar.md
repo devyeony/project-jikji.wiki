@@ -26,6 +26,7 @@
 
 ### ⚽ Trouble Shooting
 
+- [CI/CD에서 gitignore 처리한 파일 읽어오기](https://github.com/devyeony/project-jikji/wiki/CI-CD에서-gitignore-처리한-파일-읽어오기)
 - [프로젝트 구텐베르크에서 책 데이터 가져오기](https://github.com/devyeony/project-jikji/wiki/프로젝트-구텐베르크에서-책-데이터-가져오기)
 
 ---
