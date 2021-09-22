@@ -1,1 +1,6 @@
-내용
+- DB 정보, JWT 관련 비밀키가 담긴 백엔드 쪽 application.yml 파일과 OAuth 키가 담긴 프론트 쪽 env 파일을 퍼블릭한 깃허브 레퍼지토리에 올리지 않기 위해 gitignore 처리함
+    - 있어야 동작하는 파일들이 깃허브에 있다 보니 Travis CI 관련해서 CI/CD 쪽에서 에러가 발생하고 자동 테스트와 자동 배포에 지장이 가게 됨
+    - 찾아보니 Travis CI 쪽 CLI로 파일 또는 압축파일을 암호화해서 암호화한 파일을 깃허브 레퍼지토리 루트 디렉토리에 올리고 develop 브랜치에 푸시해서 CI/CD 될 때 복호화하고 압축해제하는 방법이 있었다. 아래의 공식 문서와 블로그 글의 도움을 많이 받았다.
+      - [https://wellbell.tistory.com/224](https://wellbell.tistory.com/224)
+      - [https://docs.travis-ci.com/user/encrypting-files/](https://docs.travis-ci.com/user/encrypting-files/)
+    - 메인 노트북이 윈도우인데 윈도우에서 
