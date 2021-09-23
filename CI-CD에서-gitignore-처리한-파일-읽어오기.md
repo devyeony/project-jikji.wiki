@@ -8,4 +8,5 @@
     - 찾아보니 Travis CI 쪽 CLI로 파일 또는 압축파일을 암호화해서 암호화한 파일을 깃허브 레퍼지토리 루트 디렉토리에 올리고 develop 브랜치에 푸시해서 CI/CD 될 때 복호화하고 압축해제하는 방법이 있었다. 아래의 공식 문서와 블로그 글의 도움을 많이 받았다.
       - [https://wellbell.tistory.com/224](https://wellbell.tistory.com/224)
       - [https://docs.travis-ci.com/user/encrypting-files/](https://docs.travis-ci.com/user/encrypting-files/)
-    - 메인 노트북이 윈도우인데 윈도우에서 
+    - 메인 노트북이 윈도우인데 윈도우에서 <br>
+<img src=https://user-images.githubusercontent.com/54801793/134559089-321602d5-7428-4c27-99dd-55eba622b426.png>
