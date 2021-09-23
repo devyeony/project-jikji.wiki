@@ -49,7 +49,7 @@
   - [GitFlow? 들어도 봤고, 쓰고도 있는데...](https://blog.gangnamunni.com/post/understanding_git_flow/)
 - **Branch 전략**
     - 관리해야 할 브랜치가 많으면 통합이 어렵고 배포를 드물게 하게 되는 단점이 있음
-    - 따라서 기본적으로 Git Flow를 따르되  CI/CD를 고려하여 release, hotfix 브랜치는 사용하지 않고 아래 3개의 브랜치를 사용함.
+    - 따라서 기본적으로 Git Flow를 따르되 CI/CD를 고려하여 release, hotfix 브랜치는 사용하지 않고 아래 3개의 브랜치를 사용함.
     - `feature`
         - 기능을 추가하거나 이슈를 해결하기 위한 브랜치
         - 새롭게 브랜치를 생성할 때 다음과 같은 이름으로 생성
@@ -59,15 +59,15 @@
         - 현재 개발이 완료된 상태와 일치하는 브랜치
         - 다음 릴리즈를 위해 언제든지 배포될 수 있는 상태
         - 팀원들의 feature 브랜치가 merge되는 브랜치이며 conflict 발생시 push한 사람이 해결함
-        - develop 브랜치에 푸시하면 Travis CI와 AWS CodeDeploy에 의해 CI/CD가 이루어짐
-        - 개발 서버인 AWS EC2에서 정상적으로 동작하는지 확인하고 이상이 없으면 Pull Request를 작성함
+        - develop 브랜치에 푸시하면 Travis CI와 AWS CodeDeploy에 의해 CI/CD가 이루어지며 프로젝트가 AWS EC2에 배포됨
+        - 개발 서버(AWS EC2)에서 정상적으로 동작하는지 확인하고 이상이 없으면 Pull Request를 작성함
         - Pull Request 후 코드 리뷰를 받으면 main 브랜치에 push
           - 이 때 관련된 모든 작업이 완료되면 해당 feature 브랜치를 삭제하고 해당 이슈 또한 Close 처리
     - `main`
         - 현재 서비스 중인 제품의 상태와 일치하는 브랜치
         - 브랜치 이름으로 주종 관계를 암시하는 master 대신 main 사용함
-        - 매주 일요일에 서버 담당자가 백엔드는 Heroku에 배포하고 프론트엔드는 Netlify에 배포함
-        - 운영 서버 배포시 이슈가 발생하면 다시 이전 단계로 돌아감
+        - main 브랜치에 푸시하면 Travis CI에 의해 CI/CD가 이루어지며 백엔드는 Heroku에 배포되고 프론트엔드는 Netlify에 배포됨
+        - 운영 서버(Heroku, Netlify) 배포시 이슈가 발생하면 다시 이전 단계로 돌아감
         
 ## **✨ Commit Message Style Guide**
 - 타입, 이슈번호와 함께 제목을 쓰며, 제목은 한글로 쓴다.(특정 이슈와 연결짓기 어려운 경우 이슈번호는 생략할 수 있다)
@@ -111,5 +111,5 @@ feat #10 - 회원정보 불러오기 기능 추가
   - `Comment` : 승인과 무관하게 일반적인 코멘트를 달 때 선택
   - `Approve` : merge를 승인
   - `Request changes` : merge를 거절하며 변경 요청
-- 코드 리뷰가 완료되면 PR 작성자는 develop를 main으로 merge한다.
+- 코드 리뷰가 완료되면 PR 작성자는 develop를 main으로 merge하고 push한다. 
 - 관련 feature가 더 이상 필요하지 않게 되면 관련 feature 브랜치를 삭제한다. 관련 이슈가 완전히 종료되면 이슈 또한 close한다.
