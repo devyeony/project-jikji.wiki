@@ -1,4 +1,4 @@
-<img src=https://user-images.githubusercontent.com/54801793/134545500-94f32956-fa8e-48ed-adfb-e5211778fca1.png><br/>
+<img src=https://user-images.githubusercontent.com/54801793/134545779-9bf21e0e-e039-41ba-a98b-13fff7f999b2.png> <img src=https://user-images.githubusercontent.com/54801793/134545500-94f32956-fa8e-48ed-adfb-e5211778fca1.png><br/>
 - Github public repository에 push할 때 보안상 중요한 정보가 담긴 파일은 gitignore 처리해야 한다. 
   - 참고로 우리 프로젝트에서 백엔드 쪽 application-local.yml, application-dev.yml, application-prod.yml 파일에는 DB 정보와 JWT 토큰 인증 관련 비밀키가 담겨있고, 프론트 쪽 .env.local, .env.development, .env.production 파일에는 OAuth 키가 담겨 있다.
 - 문제는 CI/CD 쪽에서 발생했다. 당연히 있어야 동작하는 파일들이 깃허브 저장소에는 올라가지 않다 보니 Travis CI 관련해서 CI/CD 쪽에서 에러가 발생했고 자동 테스트와 자동 배포에 지장이 가게 되었다. 
